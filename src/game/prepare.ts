@@ -39,7 +39,7 @@ export function prepare(q: Question, rng: Rng = Math.random): Prepared {
 }
 
 export function parseNumber(input: string): number | null {
-  const cleaned = input.replace(/[%\s]/g, '').replace(',', '.')
+  const cleaned = input.replace(/[%\s]/g, '').replace(/[−–]/g, '-').replace(',', '.')
   if (cleaned === '' || !/^-?\d*\.?\d+$/.test(cleaned)) return null
   return Number(cleaned)
 }

@@ -14,7 +14,7 @@ export function EssayList({ progress, onOpen, onBack }: { progress: Progress; on
         <div />
       </div>
       <p className="muted">
-        The lecturer flagged these as likely exam questions. Answer in your own words (or aloud), then reveal the key points and tick what you covered.
+        ★ cards are questions the lecturer flagged; the others are likely long questions built from the notes. Answer in your own words (or aloud), then reveal the key points and tick what you covered.
       </p>
       <div className="topics">
         {ESSAYS.map((e) => {
@@ -25,6 +25,7 @@ export function EssayList({ progress, onOpen, onBack }: { progress: Progress; on
               <div className="muted small">{e.where}</div>
               <div className="small">
                 {e.pending && <span className="badge">not covered yet</span>}
+                {e.flagged === false && <span className="badge">likely, not flagged</span>}
                 {s?.lastScore !== undefined && <span className="badge ok">last: {s.lastScore}/{s.lastTotal}</span>}
                 {s && s.attempts > 0 && <span className="muted"> · {s.attempts} attempt{s.attempts === 1 ? '' : 's'}</span>}
               </div>
@@ -108,7 +109,7 @@ export function EssayView({ card, state, onDraft, onScore, onBack }: CardProps) 
 
       <div className="card">
         <h2 className="q-text">{card.prompt}</h2>
-        <blockquote>“{card.quote}”</blockquote>
+        {card.flagged === false ? <p className="muted small">{card.quote}</p> : <blockquote>“{card.quote}”</blockquote>}
         <div className="muted small">{card.where}</div>
         {card.pending && <p className="warn">This topic hasn't been covered in class yet. Only partial points are listed.</p>}
       </div>

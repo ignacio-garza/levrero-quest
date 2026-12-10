@@ -157,4 +157,71 @@ export const GENERATORS: Record<string, (r: Rng) => GenResult> = {
       explain: `i = 0 ⟹ π ≈ −r = −${rp}%; quantity theory: ϑ − n ≈ π ⟹ ϑ ≈ ${n} − ${rp} = ${n - rp}%. Prices fall at ${rp}%, so money earns the same real return as capital.`,
     }
   },
+
+  islmFiscal(r) {
+    const m = pick(r, [2, 2.5, 4])
+    const a = pick(r, [20, 40, 50])
+    const k = pick(r, [0.25, 0.5])
+    const h = pick(r, [50, 100, 200])
+    const co = (m * a * k) / h
+    const ans = round2(m / (1 + co))
+    return {
+      q: `IS-LM: Keynesian multiplier m = ${m}, investment sensitivity a = ${a}, money demand k = ${k}, h = ${h}. What is the fiscal multiplier?`,
+      answer: ans,
+      tolerance: 0.02,
+      explain: `m^G = m/(1 + mak/h) = ${m}/(1 + ${round2(co)}) = ${ans}. The term mak/h = ${round2(co)} is the financial crowding out.`,
+    }
+  },
+
+  taylor1993(r) {
+    const pi = int(r, 0, 6)
+    const gap = int(r, -3, 3)
+    const ans = round2(1 + 1.5 * pi + 0.5 * gap)
+    return {
+      q: `Taylor (1993): r_n = 2%, π^T = 2%, both coefficients 0.5. Inflation is ${pi}% and the output gap is ${gap}%. What nominal rate does the rule prescribe?`,
+      answer: ans,
+      tolerance: 0.05,
+      unit: '%',
+      explain: `i = 2 + π + 0.5(π − 2) + 0.5x = 1 + 1.5·${pi} + 0.5·(${gap}) = ${ans}%. ∂i/∂π = 1.5 > 1: the Taylor principle.`,
+    }
+  },
+
+  inflationTax(r) {
+    const pi = int(r, 2, 10)
+    const h = int(r, 5, 15)
+    const ans = round2((pi * h) / 100)
+    return {
+      q: `Steady state with constant real balances: the real monetary base is ${h}% of GDP and inflation is ${pi}%. How much seigniorage (% of GDP) does the inflation tax raise?`,
+      answer: ans,
+      tolerance: 0.02,
+      unit: '% of GDP',
+      explain: `With Δh = 0, s ≈ π·h = ${pi}% × ${h}% = ${ans}% of GDP: π is the tax rate, h the tax base (12_03 §6).`,
+    }
+  },
+
+  domar(r) {
+    const i = int(r, 1, 6)
+    const g = int(r, 0, 5)
+    const ans = g - i
+    return {
+      q: `Domar: the nominal interest rate on public debt is ${i}% and nominal income grows at ${g}%. What primary deficit / debt ratio φ keeps the debt/income ratio constant? (negative = a primary surplus)`,
+      answer: ans,
+      tolerance: 0.05,
+      unit: '%',
+      explain: `Debt grows at φ + i; the ratio is constant when φ + i = g ⟹ φ = ${g} − ${i} = ${ans}%. ${ans >= 0 ? 'Since i ≤ g, no primary surplus is needed.' : 'Since i > g, a primary surplus is needed.'}`,
+    }
+  },
+
+  austerity(r) {
+    const s = pick(r, [0.1, 0.15, 0.2, 0.25])
+    const t = pick(r, [0.3, 0.35, 0.4, 0.45])
+    const ans = Math.round(s * (1 - t) * 1000) / 10
+    return {
+      q: `Closed economy, no debt service: saving propensity s = ${s}, tax rate t = ${t}. Above what debt/income ratio (%) does a cut in public spending RAISE the ratio?`,
+      answer: ans,
+      tolerance: 0.15,
+      unit: '%',
+      explain: `Austerity lowers b only if b < 1/m − t = s(1 − t) = ${s} × ${round2(1 - t)} = ${ans}%. Above that, Y falls more than B (12_04 §6).`,
+    }
+  },
 }

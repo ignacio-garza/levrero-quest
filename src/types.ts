@@ -10,6 +10,16 @@ export type TopicId =
   | 'endo'
   | 'longrun'
   | 'optimum'
+  | 'cycles'
+  | 'keynes'
+  | 'expect'
+  | 'nk'
+  | 'pk'
+  | 'distrib'
+  | 'channels'
+  | 'rules'
+  | 'taylor'
+  | 'debt'
 
 interface Base {
   id: string
@@ -56,5 +66,9 @@ export interface EssayCard {
   keyPoints: string[]
   /** topic not yet covered in class */
   pending?: boolean
+  /** false = a likely question built from the notes, not one the lecturer flagged */
+  flagged?: boolean
+  /** part-1 (midterm) card: kept in the data, hidden from the app */
+  archived?: boolean
   drill?: 'forward'
 }

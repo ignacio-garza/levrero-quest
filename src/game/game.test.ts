@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
-import { QUESTIONS } from '../data'
+import { ALL_QUESTIONS, ESSAYS, QUESTIONS } from '../data'
+import { TOPICS } from '../data/topics'
 import { GENERATORS } from './generators'
 import { forwardRate, makeForwardDrill } from './forward'
-import { applyAnswer, isMidterm, pickRound, topicMastery, weakSpots } from './scheduler'
+import { applyAnswer, pickRound, topicMastery, weakSpots } from './scheduler'
 import { gradeNumber, parseNumber, prepare } from './prepare'
 import { touchDay, emptyProgress, parseBackup } from './store'
 import { levelFor, xpForLevel } from './xp'
@@ -51,20 +52,27 @@ describe('scheduler', () => {
   })
 })
 
-describe('midterm weighting', () => {
-  it('picks midterm questions more often than final-only ones in the same box', () => {
-    const mid = QUESTIONS.find(isMidterm)!
-    const fin = QUESTIONS.find((q) => !isMidterm(q))!
-    const pool = [mid, fin, ...QUESTIONS.filter((q) => q !== mid && q !== fin).slice(0, 18)]
+describe('part 1 is archived', () => {
+  it('plays only part-2 questions and essays, while keeping part 1 in the bank', () => {
+    const part1 = ['money', 'origin', 'liquidity', 'cb', 'policy', 'rates', 'sfc', 'qt', 'endo']
+    expect(QUESTIONS.some((q) => part1.includes(q.topic))).toBe(false)
+    expect(QUESTIONS.every((q) => q.session >= '10_20')).toBe(true)
+    expect(ALL_QUESTIONS.some((q) => part1.includes(q.topic))).toBe(true)
+    expect(ESSAYS.map((e) => e.id)).not.toContain('corridor')
+    for (const t of TOPICS) expect(QUESTIONS.some((q) => q.topic === t.id), t.id).toBe(true)
+  })
+
+  it('weights all active questions equally within a box', () => {
+    const [a, b] = QUESTIONS
     const rng = seeded(11)
-    let midHits = 0
-    let finHits = 0
+    let aHits = 0
+    let bHits = 0
     for (let i = 0; i < 2000; i++) {
-      const round = pickRound(pool, {}, 1, rng)
-      if (round[0] === mid) midHits++
-      if (round[0] === fin) finHits++
+      const round = pickRound([a, b], {}, 1, rng)
+      if (round[0] === a) aHits++
+      else bHits++
     }
-    expect(midHits).toBeGreaterThan(finHits * 2.5)
+    expect(Math.abs(aHits - bHits)).toBeLessThan(200)
   })
 })
 
@@ -149,9 +157,9 @@ describe('xp and streak', () => {
 
 describe('topic progress', () => {
   it('moves after a single correct answer, before anything is mastered', () => {
-    const q = QUESTIONS.find((x) => x.topic === 'endo')!
+    const q = QUESTIONS.find((x) => x.topic === 'debt')!
     const cards = { [q.id]: applyAnswer(undefined, true) }
-    const m = topicMastery(QUESTIONS, cards, 'endo')
+    const m = topicMastery(QUESTIONS, cards, 'debt')
     expect(m.mastered).toBe(0)
     expect(m.seen).toBe(1)
     expect(m.score).toBeGreaterThan(0)

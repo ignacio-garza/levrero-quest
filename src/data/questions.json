@@ -4182,5 +4182,2806 @@
       "Because of inflation"
     ],
     "explain": "Samuelson himself says it is not convincing: 'cold and selfish' competitive markets don't support the old merely because they need it."
+  },
+  {
+    "id": "opt-30",
+    "topic": "optimum",
+    "session": "10_27",
+    "type": "mc",
+    "q": "Samuelson's OLG with money: the young maximise U(1 − m/p_t, m/p_{t+1}). The first-order condition gives...",
+    "options": [
+      "MRS = p_t/p_{t+1} = 1 + r: money's real return is the fall in prices",
+      "MRS = 1: money has no return",
+      "MRS = 1 + i, the nominal interest rate",
+      "MRS = p_{t+1}/p_t"
+    ],
+    "explain": "Money carries purchasing power to old age; its real return is p_t/p_{t+1} (10_27 §1; D3 47–49)."
+  },
+  {
+    "id": "opt-31",
+    "topic": "optimum",
+    "session": "10_27",
+    "type": "match",
+    "q": "Why is OLG an unsuccessful way to put money into general equilibrium? Match each problem:",
+    "pairs": [
+      [
+        "Rate-of-return dominance",
+        "Interest-bearing assets beat money as a store of value"
+      ],
+      [
+        "Bubble",
+        "Money is valued only because it is expected to be valued (backed by the state)"
+      ],
+      [
+        "Indeterminacy",
+        "Equilibria with and without valued money coexist"
+      ],
+      [
+        "Efficiency",
+        "If the economy is already efficient, money adds nothing"
+      ]
+    ],
+    "explain": "The lecturer's verdict: not a successful way to integrate money in GE (10_27 §2; D3 49–50)."
+  },
+  {
+    "id": "opt-32",
+    "topic": "optimum",
+    "session": "10_27",
+    "type": "tf",
+    "q": "For the lecturer, Samuelson's OLG model is a convincing way to explain why money is held in general equilibrium.",
+    "answer": false,
+    "explain": "Money is dominated by interest-bearing assets, valued only as a state-backed bubble, indeterminate, and useless if the economy is efficient (10_27 §2)."
+  },
+  {
+    "id": "cy-01",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "How do neoclassical theories see output fluctuations?",
+    "options": [
+      "Waves around a trend that the fluctuations themselves do not affect",
+      "Shifts of the trend caused by demand (hysteresis)",
+      "The result of deficient effective demand",
+      "Pure noise unrelated to money"
+    ],
+    "explain": "No hysteresis: fluctuations are explained by money illusion, rigidities or forecast errors (10_27 §3)."
+  },
+  {
+    "id": "cy-02",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "Which explanations of fluctuations does the neoclassical tradition use?",
+    "options": [
+      "Money illusion, rigidities or forecast errors",
+      "Deficient demand and liquidity preference",
+      "Class conflict over distribution",
+      "The accelerator and the multiplier"
+    ],
+    "explain": "All three leave the trend untouched (10_27 §3)."
+  },
+  {
+    "id": "cy-03",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "Fisher's credit cycle: what starts the upswing?",
+    "options": [
+      "Faster money growth with adaptive expectations pushes the real rate below the natural rate",
+      "A rise in the natural rate driven by technical progress",
+      "A fall in money wages",
+      "A balanced-budget expansion"
+    ],
+    "explain": "With r below the natural rate, AD > AS and prices rise until expectations catch up (10_27 §§4–5; D3 51–52)."
+  },
+  {
+    "id": "cy-04",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "In Fisher's cycle, once expectations have caught up, the nominal rate settles at...",
+    "options": [
+      "ρ_n + g_m: the natural rate plus the rate of money growth",
+      "ρ_n alone",
+      "g_m alone",
+      "Zero"
+    ],
+    "explain": "The nominal rate incorporates the inflation produced by money growth (10_27 §5)."
+  },
+  {
+    "id": "cy-05",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "Wicksell: why can the market rate differ from the natural rate?",
+    "options": [
+      "In a credit economy, banks' loan supply is not limited by prior saving",
+      "The central bank sets the natural rate",
+      "Workers suffer money illusion",
+      "Saving does not depend on the interest rate"
+    ],
+    "explain": "Banks can lend beyond saving, so i_m and i_n can diverge (10_27 §6; D3 53)."
+  },
+  {
+    "id": "cy-06",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "Wicksell's cumulative process when the market rate is below the natural rate:",
+    "options": [
+      "Investment exceeds saving and prices rise cumulatively for as long as the gap lasts",
+      "Prices rise once and then stop",
+      "Output rises permanently above potential",
+      "Prices fall cumulatively"
+    ],
+    "explain": "A cumulative inflation (or deflation if i_m > i_n) (10_27 §6; D3 53–54)."
+  },
+  {
+    "id": "cy-07",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "tf",
+    "q": "Wicksell gives a precise mechanism that brings the market rate back to the natural rate.",
+    "answer": false,
+    "explain": "Only vaguely: pressure on bank reserves eventually aligns i_m with i_n (10_27 §7)."
+  },
+  {
+    "id": "cy-08",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "Why is Wicksell the root of today's central banking?",
+    "options": [
+      "Policy should set the market rate equal to the natural rate (neo-Wicksellian monetary policy)",
+      "He invented the money multiplier",
+      "He proposed a constant money-growth rule",
+      "He showed money is neutral in the short run"
+    ],
+    "explain": "New Keynesian Taylor rules track the natural rate: a neo-Wicksellian idea (10_27 §7)."
+  },
+  {
+    "id": "cy-09",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "What is 'forced saving'?",
+    "options": [
+      "Inflation redistributes income and forces saving, so the natural rate can move towards the market rate",
+      "Saving imposed by law on households",
+      "Saving forced by higher taxes",
+      "Saving that rises because the interest rate rises"
+    ],
+    "explain": "The gap can close from the natural-rate side (Borio today) (10_27 §8; D3 54)."
+  },
+  {
+    "id": "cy-10",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "tf",
+    "q": "For Sraffa, against Hayek, the 'stolen' saving of forced saving is given back once inflation stops.",
+    "answer": false,
+    "explain": "Sraffa: the saving taken by inflation isn't returned, so the capital accumulated stays (10_27 §8)."
+  },
+  {
+    "id": "cy-11",
+    "topic": "cycles",
+    "session": "10_27",
+    "type": "mc",
+    "q": "For the lecturer, the forced-saving debate is the seed of which line of theory?",
+    "options": [
+      "Post-Keynesian theories of distribution",
+      "Real business cycle theory",
+      "The quantity theory of money",
+      "Ricardian equivalence"
+    ],
+    "explain": "If the natural rate adapts to the market rate, distribution depends on monetary factors (10_27 §8)."
+  },
+  {
+    "id": "ke-01",
+    "topic": "keynes",
+    "session": "10_27",
+    "type": "mc",
+    "q": "From the Treatise to the General Theory: which two innovative elements change Keynes's theory?",
+    "options": [
+      "Saving adjusts to investment through income, and interest is a monetary phenomenon",
+      "Money is neutral and prices are flexible",
+      "Interest equates saving and investment, and wages are rigid",
+      "Expectations are rational and markets clear"
+    ],
+    "explain": "The Treatise was still Wicksellian, with a long-run tendency to potential output (10_27 §§9–10; D4 1–3)."
+  },
+  {
+    "id": "ke-02",
+    "topic": "keynes",
+    "session": "10_27",
+    "type": "mc",
+    "q": "In Keynes's simple model with government, equilibrium output is...",
+    "options": [
+      "The multiplier times autonomous demand",
+      "Potential output",
+      "Set by the quantity of money",
+      "Set by labour supply"
+    ],
+    "explain": "Y* = m·(autonomous components); ex post S − I = G − T (10_27 §11; D4 4)."
+  },
+  {
+    "id": "ke-03",
+    "topic": "keynes",
+    "session": "10_27",
+    "type": "mc",
+    "q": "Why do flexible money wages not cure unemployment for Keynes?",
+    "options": [
+      "Deflation is destructive: it raises the real burden of debt (debt deflation)",
+      "Because wages are never flexible",
+      "Because the LM is vertical",
+      "Because prices are fixed by law"
+    ],
+    "explain": "Lower wages and prices worsen debtors' balance sheets (Fisher's debt deflation; cf. Draghi) (10_27 §12; D4 5)."
+  },
+  {
+    "id": "ke-04",
+    "topic": "keynes",
+    "session": "10_27",
+    "type": "mc",
+    "q": "Keynes's policy conclusions (GT) include...",
+    "options": [
+      "Low interest rates, deficits, public investment, redistribution and incomes policies",
+      "Balanced budgets and money-wage cuts",
+      "A constant money-growth rule",
+      "Inflation targeting"
+    ],
+    "explain": "Plus the euthanasia of the rentier, which the lecturer thinks impossible (10_27 §13)."
+  },
+  {
+    "id": "ke-05",
+    "topic": "keynes",
+    "session": "10_27",
+    "type": "tf",
+    "q": "The lecturer thinks Keynes's 'euthanasia of the rentier' can actually be achieved.",
+    "answer": false,
+    "explain": "He thinks it impossible (10_27 §13)."
+  },
+  {
+    "id": "ke-06",
+    "topic": "keynes",
+    "session": "10_29",
+    "type": "mc",
+    "q": "How does Keynes reason in the General Theory, before IS-LM?",
+    "options": [
+      "A one-way chain: Ms/Md → i → I (given the MEC) → Y (via the multiplier), with feedbacks later",
+      "A simultaneous system of goods and money markets",
+      "From the labour market to output",
+      "From prices to the money supply"
+    ],
+    "explain": "IS-LM solves both markets at once instead (10_29 §§1–3, reconstructed; D4 5–8).",
+    "verified": false
+  },
+  {
+    "id": "ke-07",
+    "topic": "keynes",
+    "session": "10_29",
+    "type": "mc",
+    "q": "Which traditional elements of the GT let some M/P deliver a full-employment interest rate?",
+    "options": [
+      "Diminishing marginal product of labour and an inverse investment–interest relation",
+      "Endogenous money and the accelerator",
+      "Rational expectations and flexible prices",
+      "Markup pricing and fixed coefficients"
+    ],
+    "explain": "That is why Keynes leaned on uncertainty and liquidity preference (10_29 §§2–3, reconstructed).",
+    "verified": false
+  },
+  {
+    "id": "ke-08",
+    "topic": "keynes",
+    "session": "10_29",
+    "type": "match",
+    "q": "Two routes after the General Theory. Match:",
+    "pairs": [
+      [
+        "Post-Keynesians",
+        "Develop the innovative elements"
+      ],
+      [
+        "Hicks–Modigliani synthesis",
+        "Keep the traditional elements: Keynes as a depression case"
+      ]
+    ],
+    "explain": "10_29 §3 (reconstructed).",
+    "verified": false
+  },
+  {
+    "id": "ke-09",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "IS-LM with I = I₀ − ar + vY_d and M_d = kY + L₀ − hr. The fiscal multiplier is...",
+    "options": [
+      "m/(1 + mak/h)",
+      "(ma/h)/(1 + mak/h)",
+      "m",
+      "m/(1 − mak/h)"
+    ],
+    "explain": "Equivalently mh/(h + amk). The term mak/h is the crowding out (10_29 §§4–7; 10_30 §1; D4 9–13)."
+  },
+  {
+    "id": "ke-10",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "...and the monetary multiplier is...",
+    "options": [
+      "(ma/h)/(1 + mak/h)",
+      "m/(1 + mak/h)",
+      "a/h",
+      "mk/h"
+    ],
+    "explain": "Equivalently am/(h + amk) (10_30 §1; D4 11–12)."
+  },
+  {
+    "id": "ke-11",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "As h → ∞ (liquidity trap)...",
+    "options": [
+      "Fiscal policy is fully effective and monetary policy useless",
+      "Monetary policy is fully effective and fiscal policy useless",
+      "Both are useless",
+      "Both are fully effective"
+    ],
+    "explain": "With h → ∞ the LM is flat: no crowding out, and money can't move r (10_30 §1)."
+  },
+  {
+    "id": "ke-12",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "As h → 0 (classical case)...",
+    "options": [
+      "Monetary policy is fully effective and fiscal policy fully crowded out",
+      "Fiscal policy is fully effective",
+      "Both are useless",
+      "The multiplier is m"
+    ],
+    "explain": "Vertical LM (10_30 §1)."
+  },
+  {
+    "id": "ke-13",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "Crowding out measured by ak/h rests on which two assumptions?",
+    "options": [
+      "Exogenous money and an inverse relation between investment and the interest rate",
+      "Rational expectations and flexible prices",
+      "Fixed prices and a closed economy",
+      "Endogenous money and the accelerator"
+    ],
+    "explain": "Drop either and financial crowding out disappears (10_29 §7; 10_30 §1)."
+  },
+  {
+    "id": "ke-14",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "tf",
+    "q": "With an accelerator-type investment function, deficit spending could crowd in private investment.",
+    "answer": true,
+    "explain": "Investment then follows demand, not r (10_30 §1; 11_13 §3)."
+  },
+  {
+    "id": "ke-15",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "How did the 1960s synthesis read the Phillips curve?",
+    "options": [
+      "As a menu: pick an inflation–unemployment pair and grow M at the rate of inflation to hold M/P, i and u",
+      "As vertical at the natural rate",
+      "As irrelevant to policy",
+      "As a relation between interest rates and prices"
+    ],
+    "explain": "Even below frictional unemployment (money illusion, search, rigidities, spare capacity) (10_30 §§2–4; D4 14–17)."
+  },
+  {
+    "id": "ke-16",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "Why does the AD curve slope downward in the synthesis?",
+    "options": [
+      "Keynes effect (lower P raises M/P, lowers i, raises I), plus the Pigou effect",
+      "The multiplier",
+      "Rising marginal cost",
+      "The accelerator"
+    ],
+    "explain": "AS slopes up because of diminishing returns (10_30 §3)."
+  },
+  {
+    "id": "ke-17",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "Why does the synthesis normally prefer monetary to fiscal policy?",
+    "options": [
+      "Fiscal policy crowds out investment and long-run growth; fiscal policy only in a deep depression",
+      "Monetary policy has no lags",
+      "Fiscal policy is unconstitutional",
+      "Money is endogenous"
+    ],
+    "explain": "10_30 §5; D4 18–19."
+  },
+  {
+    "id": "ke-18",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "mc",
+    "q": "'We are all Keynesians' means, for the lecturer...",
+    "options": [
+      "Only the traditional Keynes survives: full employment becomes a matter of adjustment speed",
+      "Everyone accepts the monetary theory of interest",
+      "Everyone accepts endogenous money",
+      "Fiscal policy is always preferred"
+    ],
+    "explain": "10_30 §5."
+  },
+  {
+    "id": "ke-19",
+    "topic": "keynes",
+    "session": "10_30",
+    "type": "gen",
+    "gen": "islmFiscal"
+  },
+  {
+    "id": "ex-01",
+    "topic": "expect",
+    "session": "10_30",
+    "type": "mc",
+    "q": "What changes once the Phillips curve is expectations-augmented?",
+    "options": [
+      "Each expected inflation rate has its own short-run Phillips curve",
+      "The curve becomes horizontal",
+      "The curve disappears",
+      "Unemployment depends only on money growth"
+    ],
+    "explain": "10_30 §6; D4 18–20."
+  },
+  {
+    "id": "ex-02",
+    "topic": "expect",
+    "session": "10_30",
+    "type": "mc",
+    "q": "For Friedman, holding unemployment below the natural rate requires...",
+    "options": [
+      "Accelerating money growth and inflation",
+      "A constant inflation rate",
+      "Falling prices",
+      "A balanced budget"
+    ],
+    "explain": "Expectations keep catching up, so unemployment tends to the natural rate (10_30 §6)."
+  },
+  {
+    "id": "ex-03",
+    "topic": "expect",
+    "session": "10_30",
+    "type": "match",
+    "q": "★ Match each scheme of expectation formation:",
+    "pairs": [
+      [
+        "Extrapolative",
+        "x*_t = x_{t−1} + λ(x_{t−1} − x_{t−2})"
+      ],
+      [
+        "Adaptive",
+        "x*_t = x*_{t−1} + λ(x_{t−1} − x*_{t−1})"
+      ],
+      [
+        "Rational",
+        "Derived from the model, using all information efficiently"
+      ]
+    ],
+    "explain": "Flagged as an exam topic (10_30 §7; D4 20–21)."
+  },
+  {
+    "id": "ex-04",
+    "topic": "expect",
+    "session": "10_30",
+    "type": "mc",
+    "q": "Adaptive expectations can be rewritten as...",
+    "options": [
+      "A geometrically weighted average of past values",
+      "A simple average of the last two values",
+      "The model's equilibrium value",
+      "Last period's value"
+    ],
+    "explain": "Substituting backwards gives weights λ(1 − λ)^j (10_30 §8)."
+  },
+  {
+    "id": "ex-05",
+    "topic": "expect",
+    "session": "10_30",
+    "type": "mc",
+    "q": "In Muth's example the rational expectation is p* = (a − c)/(b + d). What is it?",
+    "options": [
+      "The price that clears the model's market, given its parameters",
+      "Last period's price",
+      "A weighted average of past prices",
+      "The price the government announces"
+    ],
+    "explain": "Rational = endogenous, from the model (10_30 §9; D4 22–23)."
+  },
+  {
+    "id": "ex-06",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "tf",
+    "q": "For the lecturer, the expectations scheme matters more than the structure of the model.",
+    "answer": false,
+    "explain": "The structure of the model, not the scheme, distinguishes approaches (10_30 §9; 11_03 §8)."
+  },
+  {
+    "id": "ex-07",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "mc",
+    "q": "New Classical macroeconomics is...",
+    "options": [
+      "Rational expectations in a traditional market-clearing model",
+      "Adaptive expectations with rigid wages",
+      "Keynes with rational expectations",
+      "Endogenous money with markup pricing"
+    ],
+    "explain": "Policy prescription: rules, not fine tuning (11_03 §1; D4 24)."
+  },
+  {
+    "id": "ex-08",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "mc",
+    "q": "Lucas's AS curve: Y = Y_o + d(P − P*) + u. Output deviates from Y_o only through...",
+    "options": [
+      "Price forecast errors (and random shocks)",
+      "Changes in money wages",
+      "Changes in the interest rate",
+      "Fiscal policy"
+    ],
+    "explain": "AD is Y = aZ − bP (11_03 §2; D4 25)."
+  },
+  {
+    "id": "ex-09",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "mc",
+    "q": "Under rational expectations, Y − Y_o = ad[Z − E(Z)]/(b + d) + bu/(b + d). So output moves only with...",
+    "options": [
+      "Unanticipated policy Z − E(Z) and random shocks",
+      "Anticipated policy E(Z)",
+      "The level of Z",
+      "Past inflation"
+    ],
+    "explain": "11_03 §§3–4; D4 26–28."
+  },
+  {
+    "id": "ex-10",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "mc",
+    "q": "Why is Z − E(Z) pure noise under a known policy rule?",
+    "options": [
+      "Agents learn the systematic rule, so only its random component v_t is unanticipated",
+      "Because Z is always zero",
+      "Because prices are rigid",
+      "Because the government lies"
+    ],
+    "explain": "Systematic policy is ineffective (11_03 §4)."
+  },
+  {
+    "id": "ex-11",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "mc",
+    "q": "How does Friedman's case differ from Lucas's?",
+    "options": [
+      "With adaptive expectations errors can persist, so policy has temporary real effects",
+      "Friedman assumed rational expectations",
+      "Friedman denied the natural rate",
+      "There is no difference"
+    ],
+    "explain": "11_03 §5."
+  },
+  {
+    "id": "ex-12",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "mc",
+    "q": "Same model with rational expectations but rigid money wages (AS = c + dP* + u). What happens?",
+    "options": [
+      "Output depends on E(Z): even anticipated policy works",
+      "Policy is still ineffective",
+      "Output depends only on u",
+      "Prices are fixed"
+    ],
+    "explain": "So it's the model's structure that decides (11_03 §§6–8; D4 30–32)."
+  },
+  {
+    "id": "ex-13",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "match",
+    "q": "Match each school to its core:",
+    "pairs": [
+      [
+        "New Classical (Lucas)",
+        "Rational expectations, exogenous money, anticipated policy ineffective"
+      ],
+      [
+        "Real business cycle",
+        "Dynamic New Classical, endogenous money, equilibrium cycles from supply shocks"
+      ],
+      [
+        "New Keynesian",
+        "RBC plus Calvo pricing, monopolistic competition and wage rigidities"
+      ]
+    ],
+    "explain": "11_03 §§9–10; D5 1–2."
+  },
+  {
+    "id": "ex-14",
+    "topic": "expect",
+    "session": "11_03",
+    "type": "tf",
+    "q": "In RBC models money is endogenous: the central bank sets the interest rate at the natural level.",
+    "answer": true,
+    "explain": "A neo-Wicksellian feature (11_03 §9; D5 1)."
+  },
+  {
+    "id": "nk-01",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "The four equations of the New Keynesian (New Consensus) model are...",
+    "options": [
+      "Phillips curve, dynamic IS, natural rate, Taylor rule",
+      "IS, LM, AD, AS",
+      "Phillips curve, LM, quantity theory, budget constraint",
+      "Euler equation, money demand, wage equation, LM"
+    ],
+    "explain": "11_05 §1; D5 3."
+  },
+  {
+    "id": "nk-02",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "The dynamic IS curve is...",
+    "options": [
+      "x_t = E_t x_{t+1} − σ(i_t − E_tπ_{t+1} − r^n_t)",
+      "x_t = E_t x_{t+1} + σ(i_t − E_tπ_{t+1} − r^n_t)",
+      "x_t = −σ·i_t",
+      "x_t = a − b·r_t + vY"
+    ],
+    "explain": "From the CRRA Euler equation with y = c, in logs, at actual and natural levels (11_05 §§2–4; D5 4–6)."
+  },
+  {
+    "id": "nk-03",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "Iterating the dynamic IS forward shows that demand depends on...",
+    "options": [
+      "The whole path of expected future real interest rates",
+      "Only today's interest rate",
+      "Past output gaps",
+      "The money supply"
+    ],
+    "explain": "11_05 §4."
+  },
+  {
+    "id": "nk-04",
+    "topic": "nk",
+    "session": "11_06",
+    "type": "mc",
+    "q": "From the CRRA Euler equation, using logs and ln(1 + z) ≈ z, you get...",
+    "options": [
+      "Δln c = σ(i − π − ρ)",
+      "Δln c = σ(ρ − i)",
+      "Δln c = i − π",
+      "c = σ·y"
+    ],
+    "explain": "Consumption grows when the real rate exceeds the rate of time preference (11_06 §8; D5 4–5)."
+  },
+  {
+    "id": "nk-05",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "What breaks once investment is added to the model?",
+    "options": [
+      "The Euler equation alone no longer gives demand: you need investment and accumulation equations",
+      "Nothing",
+      "The Phillips curve becomes vertical",
+      "Money becomes exogenous"
+    ],
+    "explain": "11_05 §5."
+  },
+  {
+    "id": "nk-06",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "The Calvo Phillips curve is...",
+    "options": [
+      "π_t = βE_tπ_{t+1} + κx_t",
+      "π_t = π_{t−1} + αx_t",
+      "π_t = −κx_t",
+      "π_t = βπ_{t−1} − κx_t"
+    ],
+    "explain": "Forward-looking firms reset prices with probability 1 − θ (11_05 §§6–7; D5 7–9)."
+  },
+  {
+    "id": "nk-07",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "In the Calvo Phillips curve, κ equals...",
+    "options": [
+      "φ(1 − θ)(1 − βθ)/θ",
+      "θ/φ",
+      "φθ(1 − β)",
+      "(1 − θ)/φ"
+    ],
+    "explain": "φ = how fast marginal cost rises with output; θ = probability of not resetting (11_05 §7)."
+  },
+  {
+    "id": "nk-08",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "A higher θ (a lower probability of resetting prices) makes the Phillips curve...",
+    "options": [
+      "Flatter: lower κ, prices react less to the output gap",
+      "Steeper",
+      "Vertical",
+      "Unchanged"
+    ],
+    "explain": "11_05 §7."
+  },
+  {
+    "id": "nk-09",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "match",
+    "q": "Ingredients of the NK Phillips curve. Match:",
+    "pairs": [
+      [
+        "Monopolistic competition",
+        "Prices set as a markup over marginal cost"
+      ],
+      [
+        "Calvo pricing",
+        "Each period only a fraction 1 − θ of firms reset prices"
+      ],
+      [
+        "φ",
+        "How fast marginal cost rises with output"
+      ],
+      [
+        "β",
+        "Discount factor of forward-looking firms"
+      ]
+    ],
+    "explain": "11_05 §§6–7."
+  },
+  {
+    "id": "nk-10",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "The natural rate in the NK model is...",
+    "options": [
+      "r^n = ρ + (1/σ)·expected natural growth",
+      "Set by the central bank",
+      "Equal to the inflation target",
+      "Zero in the long run"
+    ],
+    "explain": "A real rate fixed by 'productivity and thrift' (11_05 §8; D5 3, 10)."
+  },
+  {
+    "id": "nk-11",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "The Solow detour: why would faster natural growth g_n raise r?",
+    "options": [
+      "Unemployment lowers w and raises r, so less capital-intensive techniques are chosen until s/v = g_n",
+      "Higher g_n raises saving",
+      "The central bank reacts",
+      "It lowers the capital–output ratio by assumption"
+    ],
+    "explain": "11_05 §8."
+  },
+  {
+    "id": "nk-12",
+    "topic": "nk",
+    "session": "11_05",
+    "type": "mc",
+    "q": "Why do Taylor rules rest on contested ground in the NK model?",
+    "options": [
+      "The natural rate is unobservable, so they rely on contested estimates",
+      "They ignore inflation",
+      "They require money targeting",
+      "They are never used"
+    ],
+    "explain": "11_05 §8; 11_06 §9."
+  },
+  {
+    "id": "nk-13",
+    "topic": "nk",
+    "session": "11_06",
+    "type": "tf",
+    "q": "In the NK model, price rigidity gives demand shocks real effects in the short run but not in the long run.",
+    "answer": true,
+    "explain": "Output returns to potential; the natural rate of unemployment can be lowered only by reducing real rigidities (11_06 §9)."
+  },
+  {
+    "id": "nk-14",
+    "topic": "nk",
+    "session": "11_06",
+    "type": "mc",
+    "q": "How can the natural rate of unemployment be reduced in the NK model?",
+    "options": [
+      "Only by lowering real rigidities (labour and goods markets)",
+      "By expanding demand",
+      "By raising the inflation target",
+      "By cutting the interest rate"
+    ],
+    "explain": "11_06 §9."
+  },
+  {
+    "id": "nk-15",
+    "topic": "nk",
+    "session": "11_03",
+    "type": "tf",
+    "q": "The lecturer finds the Calvo pricing rule a convincing micro-foundation of price rigidity.",
+    "answer": false,
+    "explain": "He doubts it: firms resetting by a random draw is an ad hoc device (11_03 §10)."
+  },
+  {
+    "id": "nk-16",
+    "topic": "nk",
+    "session": "11_06",
+    "type": "mc",
+    "q": "PRW–BRW model: why is the price-setting real wage below the MPL and the bargained wage above labour supply?",
+    "options": [
+      "Monopolistic markup for PRW; unions and minimum wages for BRW",
+      "Diminishing returns for both",
+      "Rational expectations",
+      "Endogenous money"
+    ],
+    "explain": "Board only, not in D5 (11_06 §10).",
+    "verified": false
+  },
+  {
+    "id": "nk-17",
+    "topic": "nk",
+    "session": "11_06",
+    "type": "mc",
+    "q": "At the PRW ∩ BRW equilibrium...",
+    "options": [
+      "There is involuntary unemployment, with output at potential",
+      "There is full employment",
+      "Inflation accelerates",
+      "Output is below potential"
+    ],
+    "explain": "11_06 §10 (board only).",
+    "verified": false
+  },
+  {
+    "id": "nk-18",
+    "topic": "nk",
+    "session": "11_06",
+    "type": "mc",
+    "q": "Pushing employment above the PRW ∩ BRW level means...",
+    "options": [
+      "Conflict over the real wage and accelerating inflation",
+      "Falling prices",
+      "Higher profits without inflation",
+      "A permanent output gain"
+    ],
+    "explain": "11_06 §11 (board only).",
+    "verified": false
+  },
+  {
+    "id": "pk-01",
+    "topic": "pk",
+    "session": "11_06",
+    "type": "mc",
+    "q": "Which set describes post-Keynesian theories, as the lecturer lists them?",
+    "options": [
+      "Deficient demand causes unemployment; a monetary, conventional interest rate; endogenous money; effective demand in the long run",
+      "Rational expectations; natural rate; Taylor rule; Calvo pricing",
+      "Exogenous money; loanable funds; flexible wages; Say's law",
+      "Quantity theory; money neutrality; real rate by productivity and thrift"
+    ],
+    "explain": "11_06 §12; D5 12."
+  },
+  {
+    "id": "pk-02",
+    "topic": "pk",
+    "session": "11_06",
+    "type": "mc",
+    "q": "Keynes ch. 19: why can a money-wage cut raise unemployment?",
+    "options": [
+      "It redistributes towards high-saving rentiers and profits, lowering the multiplier",
+      "It raises the real wage",
+      "It raises interest rates by law",
+      "It increases imports"
+    ],
+    "explain": "11_06 §13; D5 12–13."
+  },
+  {
+    "id": "pk-03",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "In ch. 19, a money-wage cut can only raise employment through...",
+    "options": [
+      "The propensity to consume, the interest rate, or the marginal efficiency of capital",
+      "Labour supply",
+      "Exports only",
+      "The money multiplier"
+    ],
+    "explain": "And each route can fail (11_12 §2; D5 13–14)."
+  },
+  {
+    "id": "pk-04",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "Why need r not fall after a wage cut?",
+    "options": [
+      "Endogenous money: as if the LM were horizontal (or a liquidity trap)",
+      "Because the central bank fixes M",
+      "Because prices rise",
+      "Because wages are rigid"
+    ],
+    "explain": "11_12 §2."
+  },
+  {
+    "id": "pk-05",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "tf",
+    "q": "In ch. 19, if r does fall, investment must rise.",
+    "answer": false,
+    "explain": "Investment may be interest-inelastic, and the MEC may shift down (11_12 §2)."
+  },
+  {
+    "id": "pk-06",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "Which fourth negative effect does debt deflation add?",
+    "options": [
+      "Falling prices raise real debt burdens and cut credit",
+      "It raises wages",
+      "It lowers imports",
+      "It raises the money supply"
+    ],
+    "explain": "11_12 §2; D5 14."
+  },
+  {
+    "id": "pk-07",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "If r is conventional and set by the central bank, and S = I through income, then...",
+    "options": [
+      "Profitability must adjust to r (Keynes: via the capital stock and the MEC)",
+      "r adjusts to profitability",
+      "Saving adjusts through r",
+      "Investment is fixed"
+    ],
+    "explain": "11_12 §§3–4."
+  },
+  {
+    "id": "pk-08",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "match",
+    "q": "Extending effective demand to the long run: match each route.",
+    "pairs": [
+      [
+        "Route 1 (Robinson, Kaldor)",
+        "Normal utilisation, so g = s_p·r: faster accumulation needs a higher profit share"
+      ],
+      [
+        "Route 2 (supermultiplier)",
+        "Utilisation then capacity adjust; growth follows autonomous demand"
+      ]
+    ],
+    "explain": "11_12 §§5–7; D5 14–15."
+  },
+  {
+    "id": "pk-09",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "In route 1, g = s_p·r means...",
+    "options": [
+      "Capitalists earn what they spend: higher accumulation requires a higher profit rate and a lower real wage",
+      "Workers' saving finances investment",
+      "Growth is fixed by population",
+      "Distribution does not change"
+    ],
+    "explain": "11_12 §6."
+  },
+  {
+    "id": "pk-10",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "Why is consumption interest-inelastic in post-Keynesian models?",
+    "options": [
+      "It follows habits and current income; many households are credit-constrained (non-Ricardian)",
+      "Households have infinite horizons",
+      "Consumption depends on wealth only",
+      "Because prices are fixed"
+    ],
+    "explain": "11_12 §8; D5 15–16."
+  },
+  {
+    "id": "pk-11",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "Why is investment interest-inelastic in post-Keynesian models?",
+    "options": [
+      "It follows expected persistent demand (accelerator) and empirically ignores r",
+      "Firms never borrow",
+      "The MEC is fixed",
+      "The central bank sets investment"
+    ],
+    "explain": "Cf. the Oxford survey evidence (11_12 §8)."
+  },
+  {
+    "id": "pk-12",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "The theoretical reason from the capital controversy:",
+    "options": [
+      "Capital is a value magnitude that changes with distribution, so techniques can't be ranked by capital intensity independently of r",
+      "Capital is homogeneous",
+      "Capital depreciates instantly",
+      "Capital is measured in labour hours"
+    ],
+    "explain": "11_12 §9; D5 17–18."
+  },
+  {
+    "id": "pk-13",
+    "topic": "pk",
+    "session": "11_13",
+    "type": "match",
+    "q": "Capital-theory terms. Match:",
+    "pairs": [
+      [
+        "Reswitching",
+        "A technique abandoned as r rises comes back at a higher r"
+      ],
+      [
+        "Reverse capital deepening",
+        "Capital per worker rises as r rises"
+      ],
+      [
+        "Price Wicksell effect",
+        "The value of capital per worker changes with r under an unchanged technique"
+      ]
+    ],
+    "explain": "Board example: two wage–profit curves crossing twice (11_13 §1; D5 17–18)."
+  },
+  {
+    "id": "pk-14",
+    "topic": "pk",
+    "session": "11_13",
+    "type": "mc",
+    "q": "What do reswitching and reverse capital deepening imply?",
+    "options": [
+      "No downward-sloping demand for capital, so no inverse I(r)",
+      "Investment is very sensitive to r",
+      "The natural rate is well defined",
+      "Wages are rigid"
+    ],
+    "explain": "Both substitution mechanisms break (11_13 §1)."
+  },
+  {
+    "id": "pk-15",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "The cost channel lets profitability adjust to a monetary r without new capital. How?",
+    "options": [
+      "Lower r lowers costs and prices, raises the real wage and lowers the profit rate",
+      "Lower r raises investment",
+      "Lower r raises the MEC",
+      "Lower r lowers wages"
+    ],
+    "explain": "Unlike Keynes's MEC route (11_12 §§3, 10; D5 14, 16)."
+  },
+  {
+    "id": "pk-16",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "mc",
+    "q": "How does monetary policy still work in post-Keynesian theory?",
+    "options": [
+      "Through durables, small firms, the exchange rate, distribution and debt service; not mechanically, and asymmetrically",
+      "Through the money multiplier",
+      "Only through expectations",
+      "It does not work at all"
+    ],
+    "explain": "Rate rises bite more than cuts (11_12 §11; D5 19)."
+  },
+  {
+    "id": "pk-17",
+    "topic": "pk",
+    "session": "11_12",
+    "type": "tf",
+    "q": "In post-Keynesian theory, interest-rate cuts are as effective as rises.",
+    "answer": false,
+    "explain": "Asymmetric: rises bite more than cuts (11_12 §11)."
+  },
+  {
+    "id": "pk-18",
+    "topic": "pk",
+    "session": "11_13",
+    "type": "mc",
+    "q": "With endogenous money and interest-inelastic demand, a fiscal expansion...",
+    "options": [
+      "Causes no crowding out, and may crowd in investment via the accelerator",
+      "Is fully crowded out",
+      "Raises r a lot",
+      "Has no effect on output"
+    ],
+    "explain": "The supermultiplier (11_13 §3; D5 20)."
+  },
+  {
+    "id": "pk-19",
+    "topic": "pk",
+    "session": "11_13",
+    "type": "mc",
+    "q": "Wage rigidity, in the post-Keynesian view, is...",
+    "options": [
+      "A consequence of unemployment that stabilises prices, not its cause",
+      "The cause of unemployment",
+      "Irrelevant to prices",
+      "Due to efficiency wages"
+    ],
+    "explain": "Keynes, Kalecki (11_13 §4)."
+  },
+  {
+    "id": "pk-20",
+    "topic": "pk",
+    "session": "11_13",
+    "type": "mc",
+    "q": "A flat LM and a vertical (steep) IS mean...",
+    "options": [
+      "Monetary policy is useless for output, fiscal policy works",
+      "Fiscal policy is useless",
+      "Both work equally",
+      "Neither works"
+    ],
+    "explain": "11_13 §5; D5 21."
+  },
+  {
+    "id": "pk-21",
+    "topic": "pk",
+    "session": "11_13",
+    "type": "mc",
+    "q": "Flat AS (markup pricing) and a near-vertical AD (Y = mE − mai with a = 0) imply...",
+    "options": [
+      "Wage cuts may even lower output",
+      "Wage cuts raise output",
+      "Prices are flexible",
+      "Output is supply-determined"
+    ],
+    "explain": "11_13 §5; D5 22–23."
+  },
+  {
+    "id": "di-01",
+    "topic": "distrib",
+    "session": "11_13",
+    "type": "mc",
+    "q": "With p = (w/q)(1 + μ) + e·p^F·Z(1 + μ), which four things raise prices?",
+    "options": [
+      "Money wages, lower productivity, higher markups, higher import prices (incl. the exchange rate)",
+      "Money supply, velocity, output, interest",
+      "Taxes, subsidies, transfers, deficits",
+      "Expected inflation only"
+    ],
+    "explain": "Cost-push inflation (11_13 §6; D5 23–24)."
+  },
+  {
+    "id": "di-02",
+    "topic": "distrib",
+    "session": "11_13",
+    "type": "mc",
+    "q": "With a fixed markup, a terms-of-trade loss (dearer imports) falls on...",
+    "options": [
+      "Wages",
+      "Profits",
+      "Rentiers",
+      "Nobody"
+    ],
+    "explain": "The 'corn and oil cake' example (11_13 §6)."
+  },
+  {
+    "id": "di-03",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "Price system p = ΩAp + ΩZep^F + wl with 1 + ρ = 1 + i + np. Given w, e, p^F and np...",
+    "options": [
+      "n equations, n + 1 unknowns: one degree of freedom",
+      "As many equations as unknowns",
+      "Two degrees of freedom",
+      "No solution"
+    ],
+    "explain": "11_13 §7; 11_17 §1; D5 25–26."
+  },
+  {
+    "id": "di-04",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "What closes the system in the monetary theory of distribution?",
+    "options": [
+      "The monetary rate of interest i, set by the central bank",
+      "The real wage set by bargaining",
+      "The profit rate set by productivity",
+      "The quantity of money"
+    ],
+    "explain": "11_17 §§1–2."
+  },
+  {
+    "id": "di-05",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "The chain after a rise in i:",
+    "options": [
+      "Costs ↑ → p/w ↑ → real wage ↓",
+      "Costs ↓ → prices ↓ → real wage ↑",
+      "Investment ↓ → prices ↓",
+      "Money ↓ → prices ↓"
+    ],
+    "explain": "11_17 §1."
+  },
+  {
+    "id": "di-06",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "match",
+    "q": "Match each author to their contribution:",
+    "pairs": [
+      [
+        "Sraffa",
+        "The hint that the profit rate can be set by money rates of interest"
+      ],
+      [
+        "Panico, Pivetti",
+        "Developed the monetary theory of distribution"
+      ],
+      [
+        "Tooke",
+        "Interest is a cost of production: higher i raises prices"
+      ]
+    ],
+    "explain": "11_17 §§1–2; D5 26–27."
+  },
+  {
+    "id": "di-07",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "tf",
+    "q": "The monetary theory of distribution is a mechanical theory: i determines r one-for-one at every moment.",
+    "answer": false,
+    "explain": "'Not a mechanical theory' (11_17 §2)."
+  },
+  {
+    "id": "di-08",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "Can a once-and-for-all rise in money wages change distribution?",
+    "options": [
+      "Only indirectly, via the central bank's reaction",
+      "Yes, permanently",
+      "No, never",
+      "Only if productivity falls"
+    ],
+    "explain": "11_17 §3."
+  },
+  {
+    "id": "di-09",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "Continuous money-wage rises change distribution because...",
+    "options": [
+      "They lower the real rate i − Δp/p, unless the CB raises i",
+      "They raise the nominal rate",
+      "They raise productivity",
+      "They lower markups by law"
+    ],
+    "explain": "11_17 §3."
+  },
+  {
+    "id": "di-10",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "With historical-cost pricing, Δp/p = γ·W_0/Q_0. Real wages rise by...",
+    "options": [
+      "γ(1 − W_0/Q_0)",
+      "γ",
+      "γ·W_0/Q_0",
+      "0"
+    ],
+    "explain": "Temporary for one rise, lasting for continuous rises unless i adjusts (11_17 §§4–5; D5 28–29)."
+  },
+  {
+    "id": "di-11",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "Conflict inflation arises from...",
+    "options": [
+      "An aspiration gap between workers' target real wage and the one implied by the CB's target real rate",
+      "Excess money growth",
+      "Excess demand at full employment",
+      "Import prices only"
+    ],
+    "explain": "Rowthorn-type aspiration gap (11_17 §6; D5 30–31)."
+  },
+  {
+    "id": "di-12",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "Which variables enter workers' target wage w^WT = ε_0 + ε_1u + ε_2n^tu + ε_3y?",
+    "options": [
+      "Unemployment, union density, productivity",
+      "Interest rate, exchange rate, prices",
+      "Money supply, velocity, output",
+      "Profits, rents, taxes"
+    ],
+    "explain": "11_17 §6."
+  },
+  {
+    "id": "di-13",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "What stops conflict inflation from accelerating for ever?",
+    "options": [
+      "Workers or the CB revise their targets (or an intermediate real wage settles)",
+      "The quantity of money",
+      "The natural rate of unemployment",
+      "Nothing"
+    ],
+    "explain": "11_17 §6; 11_24 §1."
+  },
+  {
+    "id": "di-14",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "With I = v_n·g^e·Y, the supermultiplier is...",
+    "options": [
+      "Y = A/(1 − c(1 − t) − v_n·g^e + z)",
+      "Y = A/(1 − c)",
+      "Y = A/(s + t)",
+      "Y = v_n·g^e·A"
+    ],
+    "explain": "Capacity-creating investment enters the denominator (11_17 §7; D5 32–34)."
+  },
+  {
+    "id": "di-15",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "In the supermultiplier model, long-run growth follows...",
+    "options": [
+      "The growth of autonomous, non-capacity-creating demand",
+      "Population growth",
+      "The saving rate",
+      "The profit rate"
+    ],
+    "explain": "A = C_a + G + E (11_17 §7)."
+  },
+  {
+    "id": "di-16",
+    "topic": "distrib",
+    "session": "11_17",
+    "type": "mc",
+    "q": "Closed economy, no state: g^z = s̄/v_n = g^w at normal utilisation. What adjusts so that saving fits?",
+    "options": [
+      "The average propensity to save, through the share of autonomous consumption",
+      "The profit share",
+      "The interest rate",
+      "The capital–output ratio"
+    ],
+    "explain": "Distribution need not change (11_17 §7)."
+  },
+  {
+    "id": "ch-01",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "match",
+    "q": "Match each transmission channel to its mechanism:",
+    "pairs": [
+      [
+        "Monetary",
+        "r → consumption and investment"
+      ],
+      [
+        "Equity",
+        "Asset prices → Tobin's q → investment"
+      ],
+      [
+        "Credit",
+        "Bank lending and balance sheets → loans"
+      ],
+      [
+        "Exchange rate",
+        "Interest differential → capital flows → appreciation → net exports"
+      ],
+      [
+        "Wealth",
+        "Outside money and asset revaluation → spending"
+      ]
+    ],
+    "explain": "Plus the sixth, the cost channel (11_24 §§2–8; D6 1–10)."
+  },
+  {
+    "id": "ch-02",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "Why is the monetary channel's effectiveness uncertain?",
+    "options": [
+      "Demand is interest-inelastic: at the zero lower bound it responded weakly ('a horse to water')",
+      "Because the CB can't set rates",
+      "Because money is exogenous",
+      "Because of the Lucas critique"
+    ],
+    "explain": "11_24 §3; D6 2."
+  },
+  {
+    "id": "ch-03",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "Tobin's q = A_k/P_k = r_e/r_a > 1 → invest. Why is it 'the same rule in disguise'?",
+    "options": [
+      "It amounts to investing when the return on capital exceeds the market rate (MEC > i)",
+      "It uses the money multiplier",
+      "It ignores profits",
+      "It depends on wages"
+    ],
+    "explain": "11_24 §4; D6 3."
+  },
+  {
+    "id": "ch-04",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "The theoretical novelty of the credit channel:",
+    "options": [
+      "Even with a horizontal LM, credit conditions shift the IS",
+      "It makes the LM vertical",
+      "It needs exogenous money",
+      "It works only through the exchange rate"
+    ],
+    "explain": "Stiglitz, Greenwald, Weiss (11_24 §5; D6 3–4)."
+  },
+  {
+    "id": "ch-05",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "match",
+    "q": "Credit channel. Match:",
+    "pairs": [
+      [
+        "Bank lending channel (Bernanke–Blinder)",
+        "Lower reserves and deposits cut loans to bank-dependent firms"
+      ],
+      [
+        "Balance-sheet channel (Mishkin)",
+        "Lower collateral and cash flow cut access to loans"
+      ]
+    ],
+    "explain": "11_24 §5; D6 4."
+  },
+  {
+    "id": "ch-06",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "Uncovered interest parity (no risk premia):",
+    "options": [
+      "i − i* ≈ E(ė): capital flows in if i − i* > E(ė)",
+      "i = i* always",
+      "e = P/P*",
+      "i − i* = π − π*"
+    ],
+    "explain": "e = domestic per foreign currency, so e ↓ = appreciation (11_24 §6; D6 5)."
+  },
+  {
+    "id": "ch-07",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "In the alternative mechanism of the exchange-rate channel, what is added to the traditional one?",
+    "options": [
+      "Effects on income distribution and on investment through the accelerator",
+      "The money multiplier",
+      "Rational expectations",
+      "Ricardian equivalence"
+    ],
+    "explain": "11_24 §6; D6 5."
+  },
+  {
+    "id": "ch-08",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "match",
+    "q": "Match the two kinds of crowding out:",
+    "pairs": [
+      [
+        "Real crowding out",
+        "Direct displacement from bottlenecks or full employment of resources"
+      ],
+      [
+        "Financial crowding out",
+        "Higher r from deficit spending cuts investment (monetary retroaction)"
+      ]
+    ],
+    "explain": "The lecturer accepts the first in specific cases (war economies) (11_24 §7a; D6 6)."
+  },
+  {
+    "id": "ch-09",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "Outside money is...",
+    "options": [
+      "A liability of the state and an asset of the private sector, so private net wealth",
+      "A claim within the private sector",
+      "Bank deposits",
+      "Corporate bonds"
+    ],
+    "explain": "Gurley and Shaw (1956) (11_24 §7b; D6 7)."
+  },
+  {
+    "id": "ch-10",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "tf",
+    "q": "An open-market purchase of bonds increases the private sector's net wealth.",
+    "answer": false,
+    "explain": "Base money is swapped for bonds: only the composition changes (D6 7)."
+  },
+  {
+    "id": "ch-11",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "Deficit spending raises private financial wealth because...",
+    "options": [
+      "G + iB = T + ΔM + ΔB, and ΔM + ΔB are private assets",
+      "Taxes fall",
+      "Inside money rises",
+      "The CB buys bonds"
+    ],
+    "explain": "11_24 §7c; D6 7."
+  },
+  {
+    "id": "ch-12",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "The decisive reply to Barro (and Pesek–Saving) on the slides:",
+    "options": [
+      "Public deficits generate private saving that would otherwise not exist (S − I = G − T)",
+      "Taxes are never raised",
+      "Households are immortal",
+      "Bonds have no interest"
+    ],
+    "explain": "Only if Y = Y_p must higher G cut C or I (D6 8)."
+  },
+  {
+    "id": "ch-13",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "Kaldor's and Tobin's objection to the real balance effect:",
+    "options": [
+      "A rise in consumption would mean a change in the propensity to save; the first response is a portfolio adjustment",
+      "Prices never fall",
+      "Money is not wealth",
+      "The Pigou effect is too strong"
+    ],
+    "explain": "Plus debt deflation if M/P rises from falling prices (11_24 §8; D6 8)."
+  },
+  {
+    "id": "ch-14",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "match",
+    "q": "Wealth channel, asset-market effects (Gurley and Shaw). Match:",
+    "pairs": [
+      [
+        "Revaluation",
+        "Asset prices change: consumption, collateral"
+      ],
+      [
+        "Availability",
+        "Quantity of funds: more loans, less debt"
+      ],
+      [
+        "Yield",
+        "Asset returns change: substitution and income effects"
+      ]
+    ],
+    "explain": "11_24 §8; D6 9–10."
+  },
+  {
+    "id": "ch-15",
+    "topic": "channels",
+    "session": "11_24",
+    "type": "mc",
+    "q": "What do the Yale 'new view' and the Radcliffe Report (1959) stress?",
+    "options": [
+      "Many imperfectly substitutable assets: transmission runs through many interest rates",
+      "A single interest rate",
+      "The money multiplier",
+      "Rational expectations"
+    ],
+    "explain": "Kaldor wrote a minority report (11_24 §8; D6 10)."
+  },
+  {
+    "id": "ch-16",
+    "topic": "channels",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Tobin's example: the authorities sell 100 of bonds and spend 50 of the proceeds. Then...",
+    "options": [
+      "Private wealth rises by 50 and money held falls by 50",
+      "Wealth rises by 100",
+      "Wealth is unchanged",
+      "Money rises by 50"
+    ],
+    "explain": "Fiscal expansion with a restrictive monetary effect (11_26 §1; D6 11)."
+  },
+  {
+    "id": "ch-17",
+    "topic": "channels",
+    "session": "11_26",
+    "type": "match",
+    "q": "Tobin's two cases. Match:",
+    "pairs": [
+      [
+        "M–B substitutability high, B–K low",
+        "Small rise in r: the wealth effect prevails, demand for capital rises"
+      ],
+      [
+        "M–B low, B–K high",
+        "Large rise in r: the substitution effect prevails, demand for capital falls"
+      ]
+    ],
+    "explain": "11_26 §1; D6 12."
+  },
+  {
+    "id": "ch-18",
+    "topic": "channels",
+    "session": "11_26",
+    "type": "mc",
+    "q": "B. Friedman's stock–flow model: σ > σ* gives...",
+    "options": [
+      "Portfolio crowding in",
+      "Portfolio crowding out",
+      "Only monetary retroaction",
+      "No effect"
+    ],
+    "explain": "σ = relative substitutability, σ* = relative wealth effect ('critical value') (D6 19–20)."
+  },
+  {
+    "id": "ch-19",
+    "topic": "channels",
+    "session": "11_26",
+    "type": "tf",
+    "q": "The formal B. Friedman / Tobin stock–flow model is required for the exam.",
+    "answer": false,
+    "explain": "Reading only: know the idea (imperfect substitutability, crowding in) (11_26 §0)."
+  },
+  {
+    "id": "ch-20",
+    "topic": "channels",
+    "session": "11_26",
+    "type": "mc",
+    "q": "How does Tobin's crowding in differ from crowding in through the accelerator?",
+    "options": [
+      "Tobin's comes from a portfolio effect with a traditional investment function",
+      "They are the same",
+      "Tobin's needs endogenous money",
+      "The accelerator needs a desired K/W ratio"
+    ],
+    "explain": "11_26 §1."
+  },
+  {
+    "id": "ru-01",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "The Tinbergen criterion:",
+    "options": [
+      "At least one independent instrument for each independent policy objective",
+      "One objective per central bank",
+      "Rules beat discretion",
+      "Peg the interest rate"
+    ],
+    "explain": "D6 21."
+  },
+  {
+    "id": "ru-02",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "match",
+    "q": "Poole: which instrument stabilises output?",
+    "pairs": [
+      [
+        "Shocks in the goods market (IS uncertain)",
+        "Hold the money supply, let r move"
+      ],
+      [
+        "Shocks in money demand (LM uncertain)",
+        "Peg the interest rate, let M adjust"
+      ]
+    ],
+    "explain": "11_26 §3; D6 23–24."
+  },
+  {
+    "id": "ru-03",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "The main limitation of Poole's model, per the slides:",
+    "options": [
+      "It assumes the central bank can control the money supply",
+      "It ignores goods-market shocks",
+      "It assumes rational expectations",
+      "It has no IS curve"
+    ],
+    "explain": "D6 25."
+  },
+  {
+    "id": "ru-04",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Of the four types of uncertainty, Poole deals with...",
+    "options": [
+      "The origin of the disturbances",
+      "Parameter values",
+      "Information lags",
+      "The lag structure"
+    ],
+    "explain": "D6 22."
+  },
+  {
+    "id": "ru-05",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Masson, Savastano and Sharma (1997): Friedman's k% rule and a pegged exchange rate are...",
+    "options": [
+      "Simple passive rules",
+      "Simple active rules",
+      "Discretion",
+      "Intermediate non-monetary targets"
+    ],
+    "explain": "D6 26."
+  },
+  {
+    "id": "ru-06",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "In that classification, inflation targeting is...",
+    "options": [
+      "An active rule: a final target pursued by adjusting instruments",
+      "A passive rule",
+      "Monetary targeting",
+      "Exchange-rate targeting"
+    ],
+    "explain": "Bundesbank monetary targeting (1980s) = intermediate monetary target (D6 26)."
+  },
+  {
+    "id": "ru-07",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Which argument for rules relies on agents changing behaviour when policy changes?",
+    "options": [
+      "The Lucas critique",
+      "The Tinbergen criterion",
+      "Poole's model",
+      "The Taylor principle"
+    ],
+    "explain": "D6 26."
+  },
+  {
+    "id": "ru-08",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Some Keynesians favour rules for distributive reasons, e.g.",
+    "options": [
+      "Pasinetti's rule: the rate equal to productivity growth",
+      "Friedman's k% rule",
+      "The Taylor rule",
+      "Inflation targeting"
+    ],
+    "explain": "Or a rate near zero (euthanasia of the rentier) (11_26 §4)."
+  },
+  {
+    "id": "ru-09",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Why is the inflation-targeting reaction function forward-looking (π^e_{t+j})?",
+    "options": [
+      "Policy acts with lags: today's rate affects inflation only at t + j",
+      "Because of rational expectations",
+      "Because past inflation is unknown",
+      "Because of the zero lower bound"
+    ],
+    "explain": "D6 27–28."
+  },
+  {
+    "id": "ru-10",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Loss L = ½[λx² + a(π − π^T)²]. When are the iso-loss curves circles?",
+    "options": [
+      "When λ = a (balanced weights)",
+      "When λ = 0",
+      "When λ < a",
+      "Never"
+    ],
+    "explain": "λ = 0: only inflation; 0 < λ < a: ellipses (D6 27)."
+  },
+  {
+    "id": "ru-11",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Features of New Consensus models:",
+    "options": [
+      "Potential output independent of demand; vertical long-run Phillips curve; a central-bank reaction rule",
+      "Endogenous potential; horizontal PC; money targeting",
+      "Rational expectations; no rigidities; exogenous money",
+      "Hysteresis; conflict inflation; cost channel"
+    ],
+    "explain": "D6 30."
+  },
+  {
+    "id": "ru-12",
+    "topic": "rules",
+    "session": "11_27",
+    "type": "mc",
+    "q": "Walsh's simple model: the Phillips curve is...",
+    "options": [
+      "π_t = π_{t−1} + αx",
+      "π_t = βEπ_{t+1} + κx",
+      "π_t = π^T − ax",
+      "π_t = αx"
+    ],
+    "explain": "x = (y − y_p)/y_p (D6 30)."
+  },
+  {
+    "id": "ru-13",
+    "topic": "rules",
+    "session": "11_27",
+    "type": "mc",
+    "q": "The monetary policy rule (MPR) π_t = π^T − a·x comes from...",
+    "options": [
+      "Minimising the CB's loss function subject to the Phillips curve",
+      "The IS curve",
+      "The Taylor rule",
+      "The quantity theory"
+    ],
+    "explain": "D6 32."
+  },
+  {
+    "id": "ru-14",
+    "topic": "rules",
+    "session": "11_27",
+    "type": "mc",
+    "q": "From the IS y = y₀ − br, the output gap is...",
+    "options": [
+      "x = b₁(r_n − r)",
+      "x = b₁(r − r_n)",
+      "x = r − r_n",
+      "x = y₀ − b₁r_n"
+    ],
+    "explain": "b₁ = b/y_p; r_n = x₀/b₁ (D6 31)."
+  },
+  {
+    "id": "ru-15",
+    "topic": "rules",
+    "session": "11_27",
+    "type": "mc",
+    "q": "★ The reaction function of the simple New Consensus model:",
+    "options": [
+      "Δr ≡ r − r_n = h(π_{t−1} − π^T), with h = 1/[b₁(a + α)]",
+      "Δr = h(π^T − π_{t−1})",
+      "r = r_n always",
+      "i = r_n + 1.5π"
+    ],
+    "explain": "Equate PC and MPR, then substitute x = b₁(r_n − r) (D6 30–32)."
+  },
+  {
+    "id": "ru-16",
+    "topic": "rules",
+    "session": "11_27",
+    "type": "mc",
+    "q": "With L = γx² + λ(π − π^T)², minimising subject to the Phillips curve gives an MPR slope a equal to...",
+    "options": [
+      "γ/(λα)",
+      "λα/γ",
+      "1/α",
+      "γλ"
+    ],
+    "explain": "dL/dx = 2γx + 2λα(π − π^T) = 0 (11_27 §2, step 3)."
+  },
+  {
+    "id": "ru-17",
+    "topic": "rules",
+    "session": "11_27",
+    "type": "match",
+    "q": "★ Demand shock (D6 33, Figure 1). Match each point:",
+    "pairs": [
+      [
+        "B",
+        "Shock with no reaction: x > 0 on IS₁"
+      ],
+      [
+        "C",
+        "CB raises r above the new r_n: x < 0, π^T < π < π^e"
+      ],
+      [
+        "D",
+        "End: x = 0 on IS₁, at a higher natural rate"
+      ]
+    ],
+    "explain": "In the lower panel the economy returns to A (D6 33)."
+  },
+  {
+    "id": "ru-18",
+    "topic": "rules",
+    "session": "11_27",
+    "type": "tf",
+    "q": "After a permanent demand shock, the equilibrium real rate returns to its initial level.",
+    "answer": false,
+    "explain": "It stays above the initial level if the IS shift is permanent (D6 33)."
+  },
+  {
+    "id": "ru-19",
+    "topic": "rules",
+    "session": "11_27",
+    "type": "mc",
+    "q": "A lower inflation target: what happens?",
+    "options": [
+      "MPR shifts down; the CB raises r (x < 0); the PC shifts down; r returns to the unchanged r_n",
+      "r_n falls permanently",
+      "Nothing happens",
+      "The IS shifts right"
+    ],
+    "explain": "D6 34."
+  },
+  {
+    "id": "ru-20",
+    "topic": "rules",
+    "session": "11_26",
+    "type": "mc",
+    "q": "Why can strict inflation targeting be suboptimal with supply shocks?",
+    "options": [
+      "Raising rates against an oil-price rise cuts output further",
+      "Supply shocks lower prices",
+      "The Phillips curve becomes horizontal",
+      "The natural rate disappears"
+    ],
+    "explain": "D6 29."
+  },
+  {
+    "id": "ta-01",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "The Taylor principle requires...",
+    "options": [
+      "The nominal rate to rise more than one-for-one with inflation, so the real rate rises above r_n",
+      "The nominal rate to rise by less than inflation",
+      "A constant real rate",
+      "Money growth equal to inflation"
+    ],
+    "explain": "D7 2."
+  },
+  {
+    "id": "ta-02",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "gen",
+    "gen": "taylor1993"
+  },
+  {
+    "id": "ta-03",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "Taylor (1993): r_n = 2%, π^T = 2%, coefficients 0.5. The rule simplifies to...",
+    "options": [
+      "i = 1 + 1.5π + 0.5(y − y*)",
+      "i = 2 + 0.5π + 0.5(y − y*)",
+      "i = 1.5 + π",
+      "i = 2π"
+    ],
+    "explain": "i = 2 + π + 0.5(π − 2) + 0.5(y − y*) (D7 2)."
+  },
+  {
+    "id": "ta-04",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "Why does the 1993 rule satisfy the Taylor principle with an inflation-gap coefficient of only 0.5?",
+    "options": [
+      "Current inflation already enters one-for-one, so the total response is 1 + 0.5 = 1.5",
+      "Because 0.5 > 0",
+      "Because r_n = 2%",
+      "It doesn't"
+    ],
+    "explain": "In the form i = r_n + π* + α(π − π*) + β(y − y_p) you need α > 1 (D7 2)."
+  },
+  {
+    "id": "ta-05",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "In NK DSGE models, the Taylor rule replaces...",
+    "options": [
+      "The LM curve: money adjusts endogenously to demand at the rate the CB sets",
+      "The IS curve",
+      "The Phillips curve",
+      "The budget constraint"
+    ],
+    "explain": "D7 1."
+  },
+  {
+    "id": "ta-06",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "match",
+    "q": "Versions of the Taylor rule. Match:",
+    "pairs": [
+      [
+        "Taylor (1999)",
+        "Core inflation; weight 1 on the output gap"
+      ],
+      [
+        "Inertial (Rudebusch–Svensson 1999)",
+        "Weight ρ on the previous period's rate"
+      ],
+      [
+        "Forward-looking (Clarida–Galí–Gertler 1999)",
+        "Inflation forecast at t + 3"
+      ]
+    ],
+    "explain": "D7 3."
+  },
+  {
+    "id": "ta-07",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "★ The combined inertial, forward-looking rule:",
+    "options": [
+      "i_t = ρi_{t−1} + (1 − ρ)[r_n + π^F_{t+j} + 0.5(π^F_{t+j} − π^T) + (y_t − y_n)]",
+      "i_t = ρi_{t−1} + r_n + π_t",
+      "i_t = r_n + π^T",
+      "i_t = (1 − ρ)i_{t−1} + ρπ_t"
+    ],
+    "explain": "0 < ρ < 1 (D7 3)."
+  },
+  {
+    "id": "ta-08",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "In the inertial rule, ρ represents...",
+    "options": [
+      "Interest-rate smoothing: the CB adjusts gradually",
+      "The inflation target",
+      "The output-gap weight",
+      "The natural rate"
+    ],
+    "explain": "Because of uncertainty about shocks (11_27 §7; D7 3)."
+  },
+  {
+    "id": "ta-09",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "Rudebusch (2006) on the large estimated weight on the past rate:",
+    "options": [
+      "It may reflect factors omitted from the rule that drive CB decisions",
+      "It proves the CB follows the rule",
+      "It is zero",
+      "It measures the natural rate"
+    ],
+    "explain": "D7 5."
+  },
+  {
+    "id": "ta-10",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "Refitting the rule to the data (Bernanke 2013; Koenig 2004) risks...",
+    "options": [
+      "Losing its prescriptive role",
+      "Making it vertical",
+      "Making money exogenous",
+      "Ignoring inflation"
+    ],
+    "explain": "Time-varying coefficients and r_n make it fit after the fact (D7 4–5)."
+  },
+  {
+    "id": "ta-11",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "Yellen (2012) stressed that...",
+    "options": [
+      "Many simple rules exist and their policy implications differ significantly",
+      "The Taylor rule is exact",
+      "Rules are useless",
+      "Only money matters"
+    ],
+    "explain": "So in practice it's a discretionary choice (D7 5)."
+  },
+  {
+    "id": "ta-12",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "mc",
+    "q": "Robertson's quasi-natural rate differs from the natural rate because it...",
+    "options": [
+      "Takes into account temporary shifts of the IS during a crisis",
+      "Is always higher",
+      "Ignores the IS",
+      "Is set by the Treasury"
+    ],
+    "explain": "Cutting to the new natural rate may still leave output below potential (D7 6)."
+  },
+  {
+    "id": "ta-13",
+    "topic": "taylor",
+    "session": "11_27",
+    "type": "match",
+    "q": "Two camps on Fed policy after 2010. Match:",
+    "pairs": [
+      [
+        "Taylor & Wieland (long-run r_n ≈ 2.5–3%)",
+        "Too expansionary"
+      ],
+      [
+        "Cúrdia, Del Negro (quasi-natural r_n, negative)",
+        "Not expansionary enough"
+      ]
+    ],
+    "explain": "Bernanke replied to the first: no accelerating inflation (D7 7)."
+  },
+  {
+    "id": "ta-14",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "Bernanke's description of the rule's role:",
+    "options": [
+      "Systematic, but not mechanical (automatic)",
+      "Mechanical and binding",
+      "Irrelevant",
+      "A legal obligation"
+    ],
+    "explain": "Bernanke 2015 (D7 8; 12_01 §2)."
+  },
+  {
+    "id": "ta-15",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "The NK reading of 2008 says the natural rate became negative. Why does this beg the question?",
+    "options": [
+      "It assumes the inverse r–demand relation, which is weak and asymmetric",
+      "Because rates were positive",
+      "Because inflation rose",
+      "Because money was exogenous"
+    ],
+    "explain": "Goodhart, Kriesler–Lavoie, Franke (D7 8–9; 12_01 §3)."
+  },
+  {
+    "id": "ta-16",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "The most fundamental criticism of the natural rate:",
+    "options": [
+      "It may not exist: Keynes (S = I through income) and the capital controversy",
+      "It is hard to estimate",
+      "It is too high",
+      "It changes slowly"
+    ],
+    "explain": "D7 10–11."
+  },
+  {
+    "id": "ta-17",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "Keynes (1939): credit is...",
+    "options": [
+      "Not an alternative to saving but a necessary preparation for it (finance vs final finance)",
+      "Limited by prior saving",
+      "Irrelevant to investment",
+      "Set by the natural rate"
+    ],
+    "explain": "D7 11."
+  },
+  {
+    "id": "ta-18",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "Why do central banks react to inflation anyway?",
+    "options": [
+      "Managers of the 'banking club' (Goodhart 1984), a target real rate, the external constraint",
+      "Because of the natural rate",
+      "Because of the Taylor principle",
+      "Because of the Lucas critique"
+    ],
+    "explain": "D7 13; 12_01 §4."
+  },
+  {
+    "id": "ta-19",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "The Gibson paradox is a co-movement between...",
+    "options": [
+      "The price level and the long-term interest rate",
+      "Inflation and the nominal rate",
+      "Money and prices",
+      "Output and the interest rate"
+    ],
+    "explain": "Not the Fisher effect, which links inflation and the nominal rate (D7 17)."
+  },
+  {
+    "id": "ta-20",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "tf",
+    "q": "The Gibson paradox is just the Fisher effect.",
+    "answer": false,
+    "explain": "Fisher: inflation and the nominal rate. Gibson: the price level and the rate (D7 17)."
+  },
+  {
+    "id": "ta-21",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "match",
+    "q": "Interpretations of the Gibson paradox. Match:",
+    "pairs": [
+      [
+        "Tooke",
+        "Interest is a component of the cost of production"
+      ],
+      [
+        "Wicksell",
+        "The market rate adjusting to a change in the natural rate"
+      ],
+      [
+        "Barsky–Summers",
+        "Gold standard: the carrying cost of gold changes its real price"
+      ]
+    ],
+    "explain": "D7 19–20."
+  },
+  {
+    "id": "ta-22",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "Who named the 'price puzzle'?",
+    "options": [
+      "Eichenbaum (1992)",
+      "Gibson (1923)",
+      "Keynes (1930)",
+      "Taylor (1993)"
+    ],
+    "explain": "Sims (1992) found it with VARs (D7 21)."
+  },
+  {
+    "id": "ta-23",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "Sims's first explanation of the price puzzle:",
+    "options": [
+      "It vanishes when commodity / imported-input prices are included: the CB reacts to expected inflation",
+      "It's due to the cost channel",
+      "It's due to money illusion",
+      "It's due to the gold standard"
+    ],
+    "explain": "Identification problem (D7 21)."
+  },
+  {
+    "id": "ta-24",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "Castelnuovo and Surico (2006): the price puzzle appears in 1960–79 but not 1983–93 because...",
+    "options": [
+      "Policy reacted too weakly to inflation in the first period",
+      "Prices were fixed in the second",
+      "Money was exogenous",
+      "There was a gold standard"
+    ],
+    "explain": "Criticised by Levrero et al. (2022) (D7 22)."
+  },
+  {
+    "id": "ta-25",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "The cost channel: why can a rate rise raise prices?",
+    "options": [
+      "Firms finance wages and inputs with loans, so interest is a cost passed into prices",
+      "It raises demand",
+      "It lowers wages",
+      "It lowers the money supply"
+    ],
+    "explain": "Barth and Ramey (2001); Pivetti (1991) (D7 23)."
+  },
+  {
+    "id": "ta-26",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "If the cost channel dominates the demand channel, a rate rise...",
+    "options": [
+      "Raises inflation, at least temporarily: tightening is counterproductive",
+      "Lowers inflation",
+      "Has no effect",
+      "Raises output"
+    ],
+    "explain": "D7 23."
+  },
+  {
+    "id": "ta-27",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "tf",
+    "q": "Through the cost channel, a once-and-for-all rate rise produces permanently higher inflation.",
+    "answer": false,
+    "explain": "Una tantum: a one-off rise in the price level, so only a temporary rise in inflation (12_01 §7)."
+  },
+  {
+    "id": "ta-28",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "Keynes (1930) on the Gibson paradox:",
+    "options": [
+      "'One of the most completely established empirical facts in the whole field of quantitative economics'",
+      "'An empirical phenomenon without a theoretical explanation'",
+      "'No problem in economics has been more hotly debated'",
+      "'A statistical artefact'"
+    ],
+    "explain": "The other two quotes are Friedman–Schwartz (1976) and Fisher (1930) (D7 17)."
+  },
+  {
+    "id": "ta-29",
+    "topic": "taylor",
+    "session": "12_01",
+    "type": "mc",
+    "q": "When is the Gibson paradox absent, per Friedman–Schwartz and Barsky–Summers?",
+    "options": [
+      "The Napoleonic period (1797–1820) and after 1971",
+      "1820–1913",
+      "Always",
+      "Only in the 1970s"
+    ],
+    "explain": "Yet it persists under fiat money as the price puzzle (D7 20–21)."
+  },
+  {
+    "id": "de-01",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "The consolidated public budget (Treasury + central bank):",
+    "options": [
+      "G + iB^P = T + ΔB^P + ΔH",
+      "G = T",
+      "G + iB = T + ΔM",
+      "G − T = ΔK"
+    ],
+    "explain": "Interest paid to the CB returns to the Treasury (12_03 §1).",
+    "verified": false
+  },
+  {
+    "id": "de-02",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "In real terms, with the ex post real rate:",
+    "options": [
+      "g + r·b_{−1} = t + Δb + s",
+      "g = t + s",
+      "g + i·b = t",
+      "b = g − t"
+    ],
+    "explain": "s = seigniorage (12_03 §2).",
+    "verified": false
+  },
+  {
+    "id": "de-03",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "Why use the ex post real rate?",
+    "options": [
+      "Anticipated inflation is neutral with a Fisher effect; unanticipated inflation lowers the real debt burden",
+      "Because r is always zero",
+      "Because inflation is always anticipated",
+      "Because the CB sets r"
+    ],
+    "explain": "12_03 §2.",
+    "verified": false
+  },
+  {
+    "id": "de-04",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "Seigniorage splits into...",
+    "options": [
+      "s = (h_t − h_{t−1}) + [π/(1 + π)]·h_{t−1}: change in real balances plus the inflation tax",
+      "s = π·b",
+      "s = i·B",
+      "s = g − t"
+    ],
+    "explain": "12_03 §3.",
+    "verified": false
+  },
+  {
+    "id": "de-05",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "tf",
+    "q": "The one-period budget is a binding constraint on the government.",
+    "answer": false,
+    "explain": "Any deficit can be financed by money or bonds unless a rule forbids it (12_03 §4).",
+    "verified": false
+  },
+  {
+    "id": "de-06",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "★ The intertemporal budget constraint says that the initial debt (with interest) equals...",
+    "options": [
+      "PV of future primary surpluses + PV of seigniorage + PV of terminal debt",
+      "Current taxes",
+      "The deficit",
+      "The money supply"
+    ],
+    "explain": "Iterate (1 + r)b_{t−1} = t − g + s + b_t forward (12_03 §4).",
+    "verified": false
+  },
+  {
+    "id": "de-07",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "The no-Ponzi-game condition:",
+    "options": [
+      "lim b_{t+i}/(1 + r)^i = 0: at some point debt is repaid without new debt",
+      "b = 0 always",
+      "r = g",
+      "Deficits are illegal"
+    ],
+    "explain": "12_03 §4.",
+    "verified": false
+  },
+  {
+    "id": "de-08",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "With the no-Ponzi condition, a positive initial debt requires...",
+    "options": [
+      "Future primary surpluses or seigniorage",
+      "Nothing",
+      "Higher interest rates",
+      "A fixed exchange rate"
+    ],
+    "explain": "(1 + r)b_{t−1} = −Σ Δ_{t+i}/(1 + r)^i, Δ = g − t − s (12_03 §4).",
+    "verified": false
+  },
+  {
+    "id": "de-09",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "match",
+    "q": "Match each regime:",
+    "pairs": [
+      [
+        "Fiscal dominance",
+        "Fiscal policy sets G and T; money adjusts (seigniorage)"
+      ],
+      [
+        "Monetary dominance",
+        "Monetary policy sets M; fiscal policy adjusts (surpluses)"
+      ]
+    ],
+    "explain": "12_03 §5.",
+    "verified": false
+  },
+  {
+    "id": "de-10",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "Sargent–Wallace's 'unpleasant monetarist arithmetic':",
+    "options": [
+      "Under fiscal dominance, lower inflation today means higher inflation tomorrow",
+      "Money is neutral",
+      "Deficits don't matter",
+      "Inflation is always fiscal"
+    ],
+    "explain": "Less seigniorage now must be made up later (12_03 §5).",
+    "verified": false
+  },
+  {
+    "id": "de-11",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "The seigniorage Laffer curve rests on which three assumptions?",
+    "options": [
+      "r set by real factors; π from money growth; money demand falling in π",
+      "Endogenous money; fixed prices; accelerator",
+      "Rational expectations; Calvo; Taylor rule",
+      "Open economy; fixed exchange rate; capital controls"
+    ],
+    "explain": "12_03 §6.",
+    "verified": false
+  },
+  {
+    "id": "de-12",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "What does the Laffer curve imply for fiscal dominance?",
+    "options": [
+      "A deficit above the curve's peak can't be financed by money, so monetary dominance and surpluses",
+      "Any deficit can be monetised",
+      "Inflation is always zero",
+      "Seigniorage rises without limit"
+    ],
+    "explain": "Hence EU-style targets (60%) (12_03 §§6–7).",
+    "verified": false
+  },
+  {
+    "id": "de-13",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "mc",
+    "q": "The no-Ponzi paradox:",
+    "options": [
+      "It holds whenever debt grows more slowly than r, so a higher r makes it easier",
+      "It requires zero debt",
+      "It requires r < g",
+      "It forbids deficits"
+    ],
+    "explain": "b₀·lim[(1 + γ)/(1 + r)]^t = 0 ⟺ γ < r (12_03 §7).",
+    "verified": false
+  },
+  {
+    "id": "de-14",
+    "topic": "debt",
+    "session": "12_03",
+    "type": "gen",
+    "gen": "inflationTax",
+    "verified": false
+  },
+  {
+    "id": "de-15",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "match",
+    "q": "Three arguments for controlling public debt, and their weak point. Match:",
+    "pairs": [
+      [
+        "The state is like a household",
+        "A sovereign state can roll its debt over"
+      ],
+      [
+        "Debt raises interest rates",
+        "Assumes the CB cannot control rates and the term structure"
+      ],
+      [
+        "Crowding out",
+        "Assumes an inverse I(r); with an accelerator, G crowds in"
+      ]
+    ],
+    "explain": "12_04 §2.",
+    "verified": false
+  },
+  {
+    "id": "de-16",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "mc",
+    "q": "Why is debt/income a questionable indicator?",
+    "options": [
+      "It compares a stock with a flow; debt/private wealth ranks countries differently",
+      "Income is not measured",
+      "Debt is a flow",
+      "It is always below 1"
+    ],
+    "explain": "12_04 §3.",
+    "verified": false
+  },
+  {
+    "id": "de-17",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "tf",
+    "q": "The literature has demonstrated that the optimal public debt ratio is 60% of GDP.",
+    "answer": false,
+    "explain": "There is no demonstration of an optimal ratio (60%, 100%, 120%?) (12_04 §3).",
+    "verified": false
+  },
+  {
+    "id": "de-18",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "mc",
+    "q": "Domar: with φ = primary deficit/debt, the debt/income ratio is constant when...",
+    "options": [
+      "φ + i = g",
+      "φ = 0",
+      "i = 0",
+      "g = 0"
+    ],
+    "explain": "If i < g, a primary deficit is compatible with a constant ratio (12_04 §4).",
+    "verified": false
+  },
+  {
+    "id": "de-19",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "gen",
+    "gen": "domar",
+    "verified": false
+  },
+  {
+    "id": "de-20",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "mc",
+    "q": "Italy's debt problem, per the lecturer:",
+    "options": [
+      "Primary surpluses for decades, but high interest rates and near-zero growth",
+      "Large primary deficits",
+      "Too much seigniorage",
+      "A fixed exchange rate with the dollar"
+    ],
+    "explain": "12_04 §4.",
+    "verified": false
+  },
+  {
+    "id": "de-21",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "mc",
+    "q": "Against Barro: the decisive objection is that...",
+    "options": [
+      "With output elasticity, deficits create the saving that absorbs the bonds, so no one must cut consumption",
+      "People are mortal",
+      "Taxes are never raised",
+      "Bonds pay no interest"
+    ],
+    "explain": "12_04 §5.",
+    "verified": false
+  },
+  {
+    "id": "de-22",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "mc",
+    "q": "A cut in the deficit raises the debt/income ratio when...",
+    "options": [
+      "The initial ratio b > s(1 − t)",
+      "b < s(1 − t)",
+      "i > g",
+      "s = 0"
+    ],
+    "explain": "Both B and Y fall; 1/m − t = s(1 − t) (12_04 §6).",
+    "verified": false
+  },
+  {
+    "id": "de-23",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "gen",
+    "gen": "austerity",
+    "verified": false
+  },
+  {
+    "id": "de-24",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "match",
+    "q": "When can public debt be a real problem? Match:",
+    "pairs": [
+      [
+        "Open economy",
+        "Balance-of-payments crises (Argentina)"
+      ],
+      [
+        "Bounded monetary sovereignty",
+        "Eurozone: no own CB, power of primary dealers"
+      ],
+      [
+        "Liquidity rushes",
+        "Bond prices fall and rates jump before the CB acts"
+      ],
+      [
+        "Distribution",
+        "Interest transfers to rentiers (Kaldor after WWII)"
+      ]
+    ],
+    "explain": "12_04 §7.",
+    "verified": false
+  },
+  {
+    "id": "de-25",
+    "topic": "debt",
+    "session": "12_04",
+    "type": "mc",
+    "q": "The lecturer's conclusion against Wray and others:",
+    "options": [
+      "You can do a lot, but not everything: there are constraints, including Kalecki's political ones",
+      "Deficits never matter",
+      "Debt must be repaid",
+      "Austerity always works"
+    ],
+    "explain": "12_04 §8.",
+    "verified": false
   }
 ]

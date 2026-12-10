@@ -1,66 +1,72 @@
 [
   {
-    "id": "corridor",
-    "title": "Explain the corridor system",
-    "prompt": "Explain the corridor system. Why does the interbank rate stay inside it?",
-    "quote": "If there is the verb 'explain', it is not sufficient to draw three lines. You must say something and explain why it is really a corridor.",
-    "where": "10_02 §8 (and 10_06 §1) · exam flag [1:21], [1:26]",
+    "id": "nc-model",
+    "title": "★ New Consensus model: the reaction function and a demand shock",
+    "prompt": "Write the simple New Consensus model, derive the reaction function and analyse the effect of a demand shock.",
+    "quote": "In the final examination I don't ask only the model, I ask to derive the reaction function, so you must know how you achieve the reaction function.",
+    "where": "11_26 §§5–6, 11_27 §§1–4 · D6 30–34 · flagged as a long question (C)",
     "keyPoints": [
-      "Names the three rates: marginal lending facility rate = ceiling, deposit facility rate = floor, MRO rate = policy rate in the middle",
-      "The overnight interbank rate oscillates around the MRO rate, because the central bank runs MROs continuously and supplies liquidity when it drifts",
-      "Ceiling: above it, a bank borrows from the central bank instead → interbank demand falls → rate falls back",
-      "Floor: below it, a bank with excess liquidity deposits at the central bank instead → interbank supply falls → rate rises back",
-      "Exception: in a severe crisis (2007–08) the rate can exceed the ceiling if the central bank does not open the window / supply liquidity",
-      "Signal: the level of the rates (up = more restrictive) and the width (narrow = less fluctuation tolerated)"
+      "Features: potential output independent of demand; Phillips curve vertical only in the long run (nominal rigidities); a central-bank reaction rule",
+      "Phillips curve π_t = π_{t−1} + αx, with x = (y − y_p)/y_p; IS y = y₀ − br; MPR π_t = π^T − ax",
+      "MPR from minimising L = γx² + λ(π − π^T)² subject to the Phillips curve (dL/dx = 0): iso-loss circles/ellipses tangent to the PC, so a downward-sloping MPR",
+      "Divide the IS by y_p: r_n = x₀/b₁ (output at potential, I = S at that output) and x = b₁(r_n − r)",
+      "Equate PC and MPR: π^T − π_{t−1} = (a + α)x, then substitute x = b₁(r_n − r)",
+      "Reaction function Δr ≡ r − r_n = h(π_{t−1} − π^T), h = 1/[b₁(a + α)]; remember r = i − π^e",
+      "Meaning: expected inflation above target → set r above r_n (and vice versa)",
+      "Demand shock: IS₀ → IS₁ raises r_n; with r unchanged x > 0 (A → B), π > π^e > π^T, the PC shifts up",
+      "The CB raises r above the new r_n to point C (PC₁ ∩ MPR): x < 0 and π^T < π < π^e",
+      "Expectations fall, the PC shifts down, r is lowered along IS₁; end at x = 0, π = π^T (A in the lower panel), D on IS₁ at a higher r_n if the shift is permanent",
+      "Bonus: the whole adjustment rests on an inverse r–demand relation (the traditional substitution mechanism)"
     ]
   },
   {
-    "id": "forward",
-    "title": "Term structure: forward rates and the upward slope",
-    "prompt": "Explain the expectations theory of the term structure. How do you obtain the forward rates implicit in the yield curve, and why is the curve usually upward-sloping?",
-    "quote": "It is implicit in the yield curve the forward interest rate expected by the market. This is the typical question in the exam, because it is very easy to answer.",
-    "where": "10_06 §§7–11; 10_08 §1 · exam flag [1:02] and [0:04–0:05]",
-    "drill": "forward",
+    "id": "taylor-inertial",
+    "title": "★ Write the inertial, forward-looking Taylor rule",
+    "prompt": "Write the inertial (forward-looking) Taylor rule and explain each variable and parameter.",
+    "quote": "Write the inertial Taylor rule… It can be very simple.",
+    "where": "11_27 §§5–7 · D7 1–3 · flagged as a short question (B)",
     "keyPoints": [
-      "Expectations theory: the expected return of the strategies (roll over short vs hold long) is the same for any horizon; the long rate ≈ average of current and expected short rates",
-      "No-arbitrage argument: if (1+R)ⁿ > Π(1+rᵢ), borrow short and invest long → short rates rise, the long rate falls, until equality",
-      "Formula: 1 + rₙ = (1 + Rₙ)ⁿ / (1 + Rₙ₋₁)ⁿ⁻¹, and can apply it with numbers",
-      "The yield curve contains a structure of forward rates: it reflects market expectations",
-      "Limit: the curve is usually upward-sloping; pure expectations would need short rates expected to rise most of the time",
-      "What explains it: liquidity premium (Hicks: lenders prefer to lend short) and a risk element rising with maturity (Meiselman, Modigliani–Sutch: long prices vary more)",
-      "Inverted curves still happen (US 2005–07, 2019): read as expected crisis / short rates expected to be cut"
+      "i_t = ρi_{t−1} + (1 − ρ)[r_n + π^F_{t+j} + 0.5(π^F_{t+j} − π^T) + (y_t − y_n)], 0 < ρ < 1",
+      "ρ = interest-rate smoothing: the CB adjusts gradually because of uncertainty about the shocks (Rudebusch–Svensson 1999)",
+      "π^F_{t+j} = the CB's forecast of inflation j periods ahead: forward-looking because policy acts with lags (Clarida–Galí–Gertler 1999; t+3)",
+      "r_n = natural rate; π^T = target; y_t − y_n = output gap; 0.5 and 1 = response coefficients",
+      "Origin: Taylor (1993) i = 2 + π + 0.5(π − 2) + 0.5(y − y*) = 1 + 1.5π + 0.5(y − y*)",
+      "Taylor principle: the nominal rate rises more than one-for-one with inflation (1 + 0.5 = 1.5 in 1993; α > 1 in the gap form)",
+      "In NK DSGE models the rule replaces the LM: money is endogenous; in the long run i − π = r_n"
     ]
   },
   {
-    "id": "matrices",
-    "title": "Balance sheet and transactions-flow matrices",
-    "prompt": "Describe the simple closed-economy stock-flow framework: what do the balance sheet and transactions-flow matrices show, and what are the key identities?",
-    "quote": "I can ask you something about this balance sheet matrix and transaction matrix, some of the identities that I have shown you. They are very simple things, but they are very important.",
-    "where": "10_08 §§3–5 · exam flag [0:57]. The matrices in the notes are reconstructed: check the slides!",
+    "id": "ibc",
+    "title": "★ The intertemporal budget constraint",
+    "prompt": "Obtain the intertemporal budget constraint starting from the one-period budget constraint. Explain the variables.",
+    "quote": "Sometimes I ask in the written exam to obtain the intertemporal budget constraint starting from the one-period budget constraint.",
+    "where": "12_03 §§1–4 · no slides yet · flagged as a short question (B)",
     "keyPoints": [
-      "Stock vs flow; final stock = initial stock + revaluations + net acquisitions",
-      "Every financial asset is another sector's liability: financial rows sum to zero; only real capital K has no counterpart",
-      "Sectoral balances (S − I) = (G − T) + (X − M): derived from Y = C + I + G + (X − M); an ex post identity, not causal (crowding out depends on whether output can change)",
-      "Net private wealth = K + B + H: public debt is private wealth (denied under Ricardian equivalence)",
-      "Transactions matrix: receipts/sources +, expenditures/acquisitions −; rows and columns sum to zero",
-      "I = ΔL (all profits distributed); government: G + r·B₋₁ − T = ΔB + ΔH; household saving = ΔD + ΔB_h",
-      "Stocks feed back on flows (interest on debt, wealth effects, Tobin's desired proportions)"
+      "Treasury and CB budgets consolidate (CB interest returns to the Treasury): G + iB^P = T + ΔB^P + ΔH",
+      "Divide by P_t; use 1 + r = (1 + i)/(1 + π) and B_{t−1}/P_t = b_{t−1}/(1 + π_t): g_t + r·b_{t−1} = t_t + (b_t − b_{t−1}) + s_t",
+      "Variables: g, t real spending and taxes; b real debt; r ex post real rate; s = ΔH/P seigniorage",
+      "Seigniorage = (h_t − h_{t−1}) + [π/(1 + π)]h_{t−1}: change in real balances plus the inflation tax",
+      "The one-period budget is no constraint: any deficit can be financed by bonds or money",
+      "Rewrite as b_{t−1} = (t_t − g_t + s_t)/(1 + r) + b_t/(1 + r) and substitute forward repeatedly (constant r)",
+      "(1 + r)b_{t−1} = Σ PV(t) − Σ PV(g) + Σ PV(s) + lim b_{t+i}/(1 + r)^i",
+      "No-Ponzi: lim b_{t+i}/(1 + r)^i = 0, so positive debt needs future primary surpluses or seigniorage",
+      "Caveat: it holds even if debt grows at γ < r, and the horizon is infinite, so it is hardly a real constraint"
     ]
   },
   {
-    "id": "quantity",
-    "title": "Quantity theory: what ensures money market equilibrium?",
-    "prompt": "In the quantity theory of money, what variable ensures equilibrium in the money market? Explain the mechanism.",
-    "quote": "What is the variable that in the quantity theory of money ensures the equilibrium in the money market? It is the price level.",
-    "where": "10_08 §§7–9 · exam flag [1:22]",
+    "id": "expectations",
+    "title": "★ Three schemes of expectation formation",
+    "prompt": "Present the extrapolative, adaptive and rational schemes of expectation formation.",
+    "quote": "This is a very simple argument of the exam: sometimes I ask this in the written exam, so you must study the schemes of formation of expectations.",
+    "where": "10_30 §§7–9 · D4 20–23 · flagged",
     "keyPoints": [
-      "Answer: the price level P",
-      "MV = PT is an accounting identity; it becomes a theory by assuming V (institutional factors) and T/Y (potential output) given and independent, and M exogenous",
-      "Why T is given: Say's law (classical) or full employment through wage flexibility and factor substitution (marginalists)",
-      "Cambridge version: M_d = k·P·Y with k = 1/V; the public holds balances in proportion to income (transactions demand)",
-      "Mechanism: M_s rises → excess money balances → spending on goods; output is given → P rises → money market equilibrium restored",
-      "Both versions work through P: in real terms the real supply falls back; in nominal terms nominal demand k·P·Y rises",
-      "Causality runs M → P; with endogenous money it reverses. Money is neutral (a veil), with the classical dichotomy"
+      "Extrapolative: x*_t = x_{t−1} + λ(x_{t−1} − x_{t−2})",
+      "Adaptive: x*_t = x*_{t−1} + λ(x_{t−1} − x*_{t−1}), correcting last period's error",
+      "Adaptive = a geometrically weighted average of past values (substitute backwards: weights λ(1 − λ)^j)",
+      "Rational (Muth): expectations are derived from the model itself, using all information efficiently; endogenous",
+      "Muth's example: p* = (a − c)/(b + d), the model's own equilibrium price",
+      "With rational expectations only unanticipated shocks create errors; with adaptive ones errors can persist",
+      "Lecturer's point: the structure of the model, not the scheme, decides policy effectiveness"
     ]
   },
   {
@@ -87,6 +93,182 @@
     ]
   },
   {
+    "id": "lucas",
+    "title": "Lucas: policy ineffectiveness, and how to get policy back",
+    "prompt": "Rational expectations and the effectiveness of monetary policy: Lucas's result, and what changes with adaptive expectations or rigid wages.",
+    "quote": "Not flagged by the lecturer: a likely long question built from the sketch (Y13, P3–P4).",
+    "where": "11_03 §§1–8 · D4 24–32",
+    "flagged": false,
+    "keyPoints": [
+      "New Classical = rational expectations in a traditional market-clearing model: rules, not fine tuning",
+      "AD Y = aZ − bP; Lucas AS Y = Y_o + d(P − P*) + u: output moves only through price forecast errors",
+      "Under RE, P* = [aE(Z) − Y_o]/b, so Y − Y_o = ad[Z − E(Z)]/(b + d) + bu/(b + d)",
+      "A known rule is learned: Z − E(Z) is pure noise, so systematic policy is ineffective",
+      "Friedman (adaptive): errors persist, so policy has temporary real effects",
+      "Same model with adaptive expectations: Y depends on Z while expectations adjust",
+      "RE with rigid money wages, AS = c + dP* + u: Y depends on E(Z), so anticipated policy works",
+      "Conclusion: the model's structure matters more than the expectations scheme"
+    ]
+  },
+  {
+    "id": "pk-demand",
+    "title": "Why is aggregate demand interest-inelastic?",
+    "prompt": "Why is aggregate demand interest-inelastic in post-Keynesian theory, and what does it imply for monetary policy?",
+    "quote": "Not flagged by the lecturer: a likely long question built from the sketch (R4).",
+    "where": "11_12 §§8–11, 11_13 §1 · D5 15–19",
+    "flagged": false,
+    "keyPoints": [
+      "Consumption follows habits and current income; many households are credit-constrained (non-Ricardian)",
+      "Investment follows expected persistent demand (accelerator) and empirically ignores r (Oxford survey)",
+      "Capital is a value magnitude that changes with distribution: techniques can't be ranked by capital intensity independently of r",
+      "Reswitching and reverse capital deepening break both substitution mechanisms and the inverse I(r)",
+      "Cost channel: lower r lowers costs and prices, raises the real wage, lowers the profit rate",
+      "Monetary policy still works through durables, small firms, the exchange rate, distribution and debt service",
+      "Not mechanically, and asymmetrically: rises bite more than cuts"
+    ]
+  },
+  {
+    "id": "channels",
+    "title": "The transmission channels of monetary policy",
+    "prompt": "What is the transmission mechanism of monetary policy? Present the main channels and their weak points.",
+    "quote": "Not flagged by the lecturer: a likely long question built from the sketch (S1).",
+    "where": "11_24 §§2–8, 11_26 §1 · D6 1–12",
+    "flagged": false,
+    "keyPoints": [
+      "Definition: the system of relationships that transmits monetary impulses to the real sector",
+      "Monetary: r → C, I; weak at the zero lower bound ('a horse to water')",
+      "Equity: Tobin's q = A_k/P_k = r_e/r_a > 1 → invest: the MEC rule in disguise; plus a wealth effect on consumption",
+      "Credit (Stiglitz, Greenwald, Weiss): bank lending (Bernanke–Blinder) and balance sheets (Mishkin) shift the IS even with a flat LM",
+      "Exchange rate: UIP i − i* ≈ E(ė); appreciation cuts net exports; alternative view adds distribution and the accelerator",
+      "Wealth: outside money is private net wealth; real balance effect (Kaldor and Tobin's objection); revaluation, availability, yield effects",
+      "Tobin: imperfect substitutability and a desired K/W ratio can make bond-financed G crowd in investment",
+      "Sixth channel: the cost channel (Gibson paradox)"
+    ]
+  },
+  {
+    "id": "taylor-limits",
+    "title": "The limits of the Taylor rule",
+    "prompt": "Discuss the theoretical and practical limits of the Taylor rule and the New Keynesian view of monetary policy. Why do central banks react to inflation anyway?",
+    "quote": "Not flagged by the lecturer: a likely long question built from the sketch (T5–T6).",
+    "where": "11_27 §§8–9, 12_01 §§1–4 · D7 4–13",
+    "flagged": false,
+    "keyPoints": [
+      "Many rules with different implications (Yellen 2012); refitting kills the prescriptive role (Bernanke 2013, Koenig 2004)",
+      "Which r_n? Natural vs Robertson's quasi-natural rate; Taylor–Wieland vs Cúrdia / Del Negro verdicts after 2010",
+      "'Systematic, but not mechanical' (Bernanke 2015)",
+      "Low, asymmetric interest elasticity of demand: the 'negative r_n' reading of 2008 begs the question",
+      "Price puzzle: low inflation after a cut doesn't reveal a lower r_n",
+      "No natural rate at all: Keynes (S = I through income; finance vs final finance) and the capital controversy",
+      "Hysteresis: fluctuations shape the trend (Summers 2014)",
+      "CBs react to inflation as managers of the 'banking club' (Goodhart), to defend a target real rate, and because of the external constraint",
+      "The 'natural rate' presents a conventional, monetary rate as an objective feature: the monetary theory of distribution"
+    ]
+  },
+  {
+    "id": "gibson",
+    "title": "The Gibson paradox, the price puzzle and the cost channel",
+    "prompt": "What is the Gibson paradox? Discuss its interpretations, the modern price puzzle and the cost channel of monetary policy.",
+    "quote": "Not flagged by the lecturer: a likely question built from the sketch (S7).",
+    "where": "11_17 §1, 12_01 §§5–7 · D7 17–23",
+    "flagged": false,
+    "keyPoints": [
+      "Co-movement of the price level and the long-term rate (Tooke; named by Keynes 1930 from Gibson 1923); not the Fisher effect",
+      "Tooke: interest is a cost of production",
+      "Wicksell: with gold money the price level depends on gold's production conditions; the paradox is the market rate adjusting to the natural rate",
+      "Barsky–Summers: a gold-standard phenomenon (carrying cost of gold); absent after 1971",
+      "It persists under fiat money as the price puzzle (Sims 1992; named by Eichenbaum)",
+      "Mainstream: identification (omitted commodity prices) or a weak policy reaction (Castelnuovo–Surico 2006); criticised by Levrero et al. (2022)",
+      "Cost channel: firms borrow to pay wages and inputs, so a persistent rate rise raises prices (Barth–Ramey; Pivetti)",
+      "Cost vs demand channel decides whether tightening lowers or raises inflation; una tantum effect on inflation"
+    ]
+  },
+  {
+    "id": "debt",
+    "title": "Is public debt a constraint?",
+    "prompt": "Is the intertemporal budget constraint a real constraint? Discuss the arguments for controlling public debt and when debt is a real problem.",
+    "quote": "Not flagged by the lecturer: a likely long question built from the sketch (U3–U4).",
+    "where": "12_03 §§5–7, 12_04 §§1–8 · no slides yet",
+    "flagged": false,
+    "keyPoints": [
+      "Traditional view: seigniorage Laffer curve rules out fiscal dominance → monetary dominance and surpluses",
+      "The IBC with an infinite horizon isn't binding; no-Ponzi holds if debt grows at γ < r",
+      "The three arguments (state = household, debt → higher r, crowding out) each rest on contested assumptions",
+      "Debt/income compares a stock with a flow; no optimal ratio; public bonds are private wealth",
+      "Domar: φ + i = g keeps the ratio constant; low i and high g matter (Italy)",
+      "Deficits create the saving that absorbs the bonds: the decisive objection to Barro",
+      "Austerity raises b if b > s(1 − t); with demand-led growth g itself responds",
+      "Real problems: BoP crises, bounded monetary sovereignty, liquidity rushes, distribution to rentiers; 'not everything is possible' (Kalecki)"
+    ]
+  },
+  {
+    "id": "corridor",
+    "title": "Explain the corridor system",
+    "prompt": "Explain the corridor system. Why does the interbank rate stay inside it?",
+    "quote": "If there is the verb 'explain', it is not sufficient to draw three lines. You must say something and explain why it is really a corridor.",
+    "where": "10_02 §8 (and 10_06 §1) · exam flag [1:21], [1:26]",
+    "keyPoints": [
+      "Names the three rates: marginal lending facility rate = ceiling, deposit facility rate = floor, MRO rate = policy rate in the middle",
+      "The overnight interbank rate oscillates around the MRO rate, because the central bank runs MROs continuously and supplies liquidity when it drifts",
+      "Ceiling: above it, a bank borrows from the central bank instead → interbank demand falls → rate falls back",
+      "Floor: below it, a bank with excess liquidity deposits at the central bank instead → interbank supply falls → rate rises back",
+      "Exception: in a severe crisis (2007–08) the rate can exceed the ceiling if the central bank does not open the window / supply liquidity",
+      "Signal: the level of the rates (up = more restrictive) and the width (narrow = less fluctuation tolerated)"
+    ],
+    "archived": true
+  },
+  {
+    "id": "forward",
+    "title": "Term structure: forward rates and the upward slope",
+    "prompt": "Explain the expectations theory of the term structure. How do you obtain the forward rates implicit in the yield curve, and why is the curve usually upward-sloping?",
+    "quote": "It is implicit in the yield curve the forward interest rate expected by the market. This is the typical question in the exam, because it is very easy to answer.",
+    "where": "10_06 §§7–11; 10_08 §1 · exam flag [1:02] and [0:04–0:05]",
+    "drill": "forward",
+    "keyPoints": [
+      "Expectations theory: the expected return of the strategies (roll over short vs hold long) is the same for any horizon; the long rate ≈ average of current and expected short rates",
+      "No-arbitrage argument: if (1+R)ⁿ > Π(1+rᵢ), borrow short and invest long → short rates rise, the long rate falls, until equality",
+      "Formula: 1 + rₙ = (1 + Rₙ)ⁿ / (1 + Rₙ₋₁)ⁿ⁻¹, and can apply it with numbers",
+      "The yield curve contains a structure of forward rates: it reflects market expectations",
+      "Limit: the curve is usually upward-sloping; pure expectations would need short rates expected to rise most of the time",
+      "What explains it: liquidity premium (Hicks: lenders prefer to lend short) and a risk element rising with maturity (Meiselman, Modigliani–Sutch: long prices vary more)",
+      "Inverted curves still happen (US 2005–07, 2019): read as expected crisis / short rates expected to be cut"
+    ],
+    "archived": true
+  },
+  {
+    "id": "matrices",
+    "title": "Balance sheet and transactions-flow matrices",
+    "prompt": "Describe the simple closed-economy stock-flow framework: what do the balance sheet and transactions-flow matrices show, and what are the key identities?",
+    "quote": "I can ask you something about this balance sheet matrix and transaction matrix, some of the identities that I have shown you. They are very simple things, but they are very important.",
+    "where": "10_08 §§3–5 · exam flag [0:57]. The matrices in the notes are reconstructed: check the slides!",
+    "keyPoints": [
+      "Stock vs flow; final stock = initial stock + revaluations + net acquisitions",
+      "Every financial asset is another sector's liability: financial rows sum to zero; only real capital K has no counterpart",
+      "Sectoral balances (S − I) = (G − T) + (X − M): derived from Y = C + I + G + (X − M); an ex post identity, not causal (crowding out depends on whether output can change)",
+      "Net private wealth = K + B + H: public debt is private wealth (denied under Ricardian equivalence)",
+      "Transactions matrix: receipts/sources +, expenditures/acquisitions −; rows and columns sum to zero",
+      "I = ΔL (all profits distributed); government: G + r·B₋₁ − T = ΔB + ΔH; household saving = ΔD + ΔB_h",
+      "Stocks feed back on flows (interest on debt, wealth effects, Tobin's desired proportions)"
+    ],
+    "archived": true
+  },
+  {
+    "id": "quantity",
+    "title": "Quantity theory: what ensures money market equilibrium?",
+    "prompt": "In the quantity theory of money, what variable ensures equilibrium in the money market? Explain the mechanism.",
+    "quote": "What is the variable that in the quantity theory of money ensures the equilibrium in the money market? It is the price level.",
+    "where": "10_08 §§7–9 · exam flag [1:22]",
+    "keyPoints": [
+      "Answer: the price level P",
+      "MV = PT is an accounting identity; it becomes a theory by assuming V (institutional factors) and T/Y (potential output) given and independent, and M exogenous",
+      "Why T is given: Say's law (classical) or full employment through wage flexibility and factor substitution (marginalists)",
+      "Cambridge version: M_d = k·P·Y with k = 1/V; the public holds balances in proportion to income (transactions demand)",
+      "Mechanism: M_s rises → excess money balances → spending on goods; output is given → P rises → money market equilibrium restored",
+      "Both versions work through P: in real terms the real supply falls back; in nominal terms nominal demand k·P·Y rises",
+      "Causality runs M → P; with endogenous money it reverses. Money is neutral (a veil), with the classical dichotomy"
+    ],
+    "archived": true
+  },
+  {
     "id": "tobin",
     "title": "Tobin's portfolio choice: derive the risk–return profile",
     "prompt": "Present Tobin's portfolio choice between money and a risky asset. Derive the risk–return profile and show how a rise in the interest rate affects the demand for money.",
@@ -100,7 +282,8 @@
       "Risk-averse investor with convex indifference curves chooses the tangency point; a₂ = σ_R/σ_g gives the risky share",
       "A rise in r rotates the profile up; if substitution beats income effect, the money share falls: inverse r–money-demand relation without corner solutions",
       "Limits: lose Keynes's changing expectations; liquidity trap only in special cases (Modigliani: r near zero)"
-    ]
+    ],
+    "archived": true
   },
   {
     "id": "kaldor",
@@ -116,6 +299,7 @@
       "Keynes and the monetarists both assume M exogenous; Keynes's exogenous M gave Friedman the V-stability test",
       "Keynes erred by thinking in terms of commodity money (gold), whose supply can't adapt; in a credit economy excess balances are extinguished (repaying debt, buying interest-bearing assets)",
       "Worked contrast with M·V(r) = Y: Friedman, M changes → nominal Y changes; Kaldor, Y changes → M adjusts at the given rate"
-    ]
+    ],
+    "archived": true
   }
 ]

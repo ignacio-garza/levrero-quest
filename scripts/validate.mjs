@@ -5,11 +5,17 @@ const read = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8')
 const questions = read('../src/data/questions.json')
 const essays = read('../src/data/essays.json')
 
-const TOPICS = ['money', 'origin', 'liquidity', 'cb', 'policy', 'rates', 'sfc', 'qt', 'endo', 'longrun', 'optimum']
-const SESSIONS = ['09_29', '10_01', '10_02', '10_06', '10_08', '10_09', '10_13', '10_15', '10_16', '10_20', '10_22', '10_23']
+const TOPICS = [
+  'money', 'origin', 'liquidity', 'cb', 'policy', 'rates', 'sfc', 'qt', 'endo', 'longrun', 'optimum',
+  'cycles', 'keynes', 'expect', 'nk', 'pk', 'distrib', 'channels', 'rules', 'taylor', 'debt',
+]
+const SESSIONS = ['09_29', '10_01', '10_02', '10_06', '10_08', '10_09', '10_13', '10_15', '10_16', '10_20', '10_22', '10_23',
+  '10_27', '10_29', '10_30', '11_03', '11_05', '11_06', '11_12', '11_13', '11_17', '11_24', '11_26', '11_27', '12_01', '12_03', '12_04',
+]
 const GENS = [
   'fisher', 'fisherInflation', 'avgShortRates', 'liquidityPremium', 'velocity',
   'cambridgeDemand', 'newPriceLevel', 'numPrices', 'haircut', 'sectoral', 'friedmanRule',
+  'islmFiscal', 'taylor1993', 'inflationTax', 'domar', 'austerity',
 ]
 
 const errors = []

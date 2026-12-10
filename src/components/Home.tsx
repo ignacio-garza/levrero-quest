@@ -58,7 +58,7 @@ export default function Home({ progress, pool, onQuick, onWeak, onTopic, onEssay
         </button>
       </div>
 
-      <p className="muted small">Rounds favour midterm material: final-only questions (from 10_20 on) come up 4× less often.</p>
+      <p className="muted small">Final exam, part 2 only (10_20 → 12_04). Part 1 is done: it passed with the midterm.</p>
 
       <h2>Topics</h2>
       <div className="topics">
@@ -85,7 +85,7 @@ export default function Home({ progress, pool, onQuick, onWeak, onTopic, onEssay
       <h2>Exam practice</h2>
       <button className="topic essay-entry" onClick={onEssays}>
         <div className="topic-head"><span className="emoji">✍️</span><strong>Mini-essays: the flagged exam questions</strong></div>
-        <div className="muted small">Corridor, term structure, matrices, quantity theory, Tobin, Kaldor, Sidrauski. Write your answer, then self-grade against the key points.</div>
+        <div className="muted small">★ New Consensus model, inertial Taylor rule, IBC, expectation schemes, Sidrauski; plus likely long questions. Write your answer, then self-grade against the key points.</div>
       </button>
 
       <footer className="foot">

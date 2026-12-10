@@ -1,6 +1,8 @@
 # Levrero Quest
 
-A study game for Levrero's Monetary Economics course (intermediate exam scope): recall rounds with XP, combos and spaced repetition, plus separate mini-essay practice for the questions the lecturer flagged.
+A study game for Levrero's Monetary Economics course, now set for the **final exam, part 2** (sessions 10_20 → 12_04): recall rounds with XP, combos and spaced repetition, plus mini-essay practice for the questions the lecturer flagged (★) and likely long questions.
+
+Part 1 (the midterm material, 09_29 → 10_16) is archived: its questions stay in `questions.json` and its essay cards carry `"archived": true`, but the app no longer shows them (`src/data/index.ts`, `ARCHIVED_TOPICS` in `src/data/topics.ts`).
 
 ## Run
 
@@ -14,7 +16,7 @@ npm run build     # validates the question bank, typechecks, builds to dist/
 ## Editing the content
 
 - `src/data/questions.json`: the question bank. For `mc` questions, **`options[0]` is the correct answer** (the UI shuffles). Types: `mc`, `tf`, `match`, `gen` (numeric, generated in `src/game/generators.ts`). Set `"verified": false` on anything built from reconstructed notes.
-- `src/data/essays.json`: mini-essay cards with the key-point checklist. The Sidrauski card is a stub until it is covered in class.
+- `src/data/essays.json`: mini-essay cards with the key-point checklist. `"flagged": false` marks a likely question built from the notes rather than one the lecturer flagged.
 - `npm run validate` checks ids, topics, sessions and shapes, and runs automatically before every build.
 
 ## How learning works
